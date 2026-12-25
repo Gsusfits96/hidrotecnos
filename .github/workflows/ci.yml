@@ -1,0 +1,109 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Compilar y verificar
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Traer el código
+        uses: actions/checkout@v4
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Comprobar tipos
+        run: npm run typecheck
+
+      - name: Probar las calculadoras
+        run: npm run test:calculators
+
+      - name: Probar la validación y la entrega de consultas
+        run: npm run test:leads
+
+      - name: Probar el consentimiento y la medición
+        run: npm run test:consent
+
+      - name: Compilar
+        run: npm run build
+        env:
+          CONTENT_SOURCE: local
+
+      - name: Revisar los archivos versionados
+        run: npm run verify:secretos
+
+      - name: Comprobar las fichas y los precios
+        run: npm run verify:fichas && npm run verify:precios
+
+      - name: Verificar el HTML generado
+        run: python3 audit/verifica_build.py
+
+      - name: Verificar que no se publiquen notas internas
+        run: python3 audit/verifica_notas_internas.py
+
+      - name: Verificar que no haya ningún guion largo
+        run: python3 audit/verifica_guiones.py
+
+      - name: Verificar la firma y los créditos
+        run: python3 audit/verifica_firma.py
+
+      - name: Verificar que el mensaje aparece en la consola del navegador
+        run: python3 audit/verifica_consola_navegador.py
+
+      - name: Verificar el consentimiento de cookies
+        run: python3 audit/verifica_consentimiento.py
+
+      - name: Verificar el sitio en marcha
+        run: python3 audit/verifica_e2e.py
+
+      - name: Comprobar que las redirecciones no formen cadena
+        run: |
+          python3 - <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+
+          reglas = json.loads(Path("content/redirects.json").read_text())
+          origenes = {r["source"] for r in reglas}
+          cadenas = [r for r in reglas if r["destination"] in origenes]
+          print(f"{len(reglas)} reglas de redirección")
+          if cadenas:
+              print("Cadenas detectadas:")
+              for c in cadenas:
+                  print(f"  {c['source']} -> {c['destination']}")
+              sys.exit(1)
+          print("ninguna forma cadena: cada URL antigua va en un solo salto")
+          PY
+
+  presupuesto:
+    name: Presupuesto de marcado
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          CONTENT_SOURCE: local
+      - name: Medir
+        run: python3 audit/presupuesto_marcado.py

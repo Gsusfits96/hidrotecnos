@@ -1,0 +1,551 @@
+{
+  "paginas": [
+    {
+      "ruta": "/",
+      "slug": "home",
+      "etiqueta": "home",
+      "titulo": "Hidrotecnos Panamá | Purificadores y fuentes de agua",
+      "descripcion": "Purificadores, dispensadores y fuentes de agua para tu hogar o negocio en Panamá. Conoce los planes de Hidrotecnos con instalación y mantenimiento."
+    },
+    {
+      "ruta": "/soluciones/",
+      "slug": "soluciones",
+      "etiqueta": "soluciones",
+      "descripcion": "Agua purificada para tu casa u oficina en Panamá. Compara equipos en alquiler con opción a compra, instalación y mantenimiento por técnicos propios."
+    },
+    {
+      "ruta": "/equipos/",
+      "slug": "equipos",
+      "etiqueta": "equipos",
+      "descripcion": "Escoge tu purificador o dispensador de agua en Panamá. Compara la plumita para el fregador, los modelos de mostrador y de piso y las fuentes de agua."
+    },
+    {
+      "ruta": "/equipos/plumita/",
+      "slug": "plumita",
+      "etiqueta": "plumita",
+      "descripcion": "La Plumita Cuello de Cisne te da agua purificada al tiempo directo en tu fregador. Compara la ultrafiltración y la ósmosis inversa para tu casa."
+    },
+    {
+      "ruta": "/equipos/dispensador-de-mostrador/",
+      "slug": "mostrador",
+      "etiqueta": "mostrador",
+      "descripcion": "Compara dispensadores de mostrador sin garrafones para tu casa u oficina. Escoge el modelo según el espacio y si prefieres agua fría, caliente o al tiempo."
+    },
+    {
+      "ruta": "/equipos/dispensador-de-piso/",
+      "slug": "piso",
+      "etiqueta": "piso",
+      "descripcion": "Deja libre el mostrador con un dispensador de piso sin garrafones. Compara los modelos AFK, FOS y HAQF para tu casa u oficina en Panamá."
+    },
+    {
+      "ruta": "/equipos/ultrafiltracion/",
+      "slug": "ultrafiltracion",
+      "etiqueta": "ultrafiltracion",
+      "descripcion": "Conoce cómo funciona la ultrafiltración de 5 etapas, qué retiene y cómo conserva los minerales naturales del agua. Compara equipos y planes en Panamá."
+    },
+    {
+      "ruta": "/equipos/osmosis-inversa/",
+      "slug": "osmosis",
+      "etiqueta": "osmosis-inversa",
+      "titulo": "Ósmosis inversa",
+      "descripcion": "Conoce las 5 etapas de la ósmosis inversa y qué necesitas para instalar un purificador en Panamá. Compara equipos para tu fregador, mostrador o piso."
+    },
+    {
+      "ruta": "/fuentes-de-agua/",
+      "slug": "fuente-venta",
+      "etiqueta": "fuente-venta",
+      "franja": false,
+      "descripcion": "Fuente de agua fría y purificada con llenador de botellas y microfiltración de 2 etapas. En venta: $749 + ITBMS. Garantía de 3 años."
+    },
+    {
+      "ruta": "/fuentes-de-agua/con-ultrafiltracion/",
+      "slug": "fuentes",
+      "etiqueta": "fuentes",
+      "titulo": "Fuentes de agua con ultrafiltración y llenador de botellas"
+    },
+    {
+      "ruta": "/fuentes-de-agua/mantenimiento/",
+      "slug": "servicio-fuentes",
+      "etiqueta": "servicio-fuentes",
+      "descripcion": "Mantenimiento y reparación de fuentes de agua de cualquier marca en Panamá. Solicita limpieza, sanitización, cambio de filtros o una visita técnica."
+    },
+    {
+      "ruta": "/planes/",
+      "slug": "planes",
+      "etiqueta": "planes",
+      "descripcion": "Compara la suscripción, el alquiler con opción a compra y la venta de purificadores de agua en Panamá. Consulta las cuotas y qué incluye cada plan."
+    },
+    {
+      "ruta": "/planes/calculadora-alquiler/",
+      "slug": "calculadora-alquiler",
+      "etiqueta": "calculadora-alquiler",
+      "descripcion": "Calcula el alquiler con opción a compra de tu purificador de agua. Escoge el equipo y revisa mes a mes cuánto pagas y cuándo será tuyo."
+    },
+    {
+      "ruta": "/planes/garrafones-vs-purificador/",
+      "slug": "calculadora-garrafones",
+      "etiqueta": "calculadora-garrafones",
+      "descripcion": "Calcula cuánto gastas en garrafones en casa o en la oficina y compara ese gasto con la cuota mensual de un purificador de agua de Hidrotecnos."
+    },
+    {
+      "ruta": "/calidad/",
+      "slug": "calidad",
+      "etiqueta": "calidad",
+      "descripcion": "Consulta los análisis de laboratorio del agua en Panamá, los certificados y las fichas técnicas de los purificadores y dispensadores de Hidrotecnos."
+    },
+    {
+      "ruta": "/hidrotecnos/",
+      "slug": "nosotros",
+      "etiqueta": "nosotros",
+      "descripcion": "Conoce al equipo de Hidrotecnos que atiende tus consultas, instala purificadores de agua y les da mantenimiento en Panamá desde 2011."
+    },
+    {
+      "ruta": "/hidrotecnos/contacto/",
+      "slug": "contacto",
+      "etiqueta": "contacto",
+      "descripcion": "Contacta a Hidrotecnos por WhatsApp, teléfono o formulario. Consulta la cobertura en Panamá y solicita una propuesta para tu casa o empresa."
+    },
+    {
+      "ruta": "/recursos/",
+      "slug": "blog",
+      "etiqueta": "blog",
+      "descripcion": "Guías de Hidrotecnos sobre purificadores, fuentes de agua y filtros: qué equipo te conviene, cuánto cuesta y cómo cuidarlo, en Panamá."
+    },
+    {
+      "ruta": "/recursos/botellones-o-dispensador-purificador/",
+      "slug": "g1",
+      "etiqueta": "blog-botellones",
+      "descripcion": "Comparamos lo que gastas en botellones con lo que pagas por un purificador conectado a la tubería, con números reales para una casa y una oficina en Panamá."
+    },
+    {
+      "ruta": "/planes/alquiler-versus-compra-de-purificadores/",
+      "slug": "g2",
+      "etiqueta": "blog-planes",
+      "descripcion": "Las tres formas de tener tu purificador, comparadas punto por punto: cuánto pagas, quién es dueño del equipo y qué cubre cada plan."
+    },
+    {
+      "ruta": "/tecnologia/ultrafiltracion-vs-osmosis-inversa/",
+      "slug": "g3",
+      "etiqueta": "blog-uf-osmosis",
+      "descripcion": "Las dos purifican el agua de tu llave. La diferencia está en qué retiene cada membrana, qué necesita para instalarse y qué agua llega a tu casa."
+    },
+    {
+      "ruta": "/tecnologia/que-es-ultrafiltracion-de-agua/",
+      "slug": "g4",
+      "etiqueta": "blog-ultrafiltracion",
+      "descripcion": "Cómo funciona la membrana, qué retiene cada una de las 5 etapas y qué necesitas para tenerla en tu casa u oficina."
+    },
+    {
+      "ruta": "/tecnologia/como-funciona-dispensador-sin-botellon/",
+      "slug": "g5",
+      "etiqueta": "blog-sin-botellon",
+      "descripcion": "Se conecta a la tubería que ya tienes, filtra el agua al momento y te la sirve fría, caliente o al tiempo. Te explicamos cómo funciona y cuál te queda mejor."
+    },
+    {
+      "ruta": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/",
+      "slug": "g6",
+      "etiqueta": "blog-casa",
+      "descripcion": "Cuatro preguntas bastan: qué agua quieres, dónde te queda mejor, qué agua llega a tu llave y cómo lo quieres pagar."
+    },
+    {
+      "ruta": "/soluciones/agua-purificada-para-oficinas-que-conviene/",
+      "slug": "g7",
+      "etiqueta": "blog-oficina",
+      "descripcion": "Qué equipo y qué cuota según cuántas personas trabajan contigo, y cuánto te ahorras frente a los botellones."
+    },
+    {
+      "ruta": "/equipos/fuente-de-agua-para-alto-trafico/",
+      "slug": "g8",
+      "etiqueta": "blog-fuentes",
+      "descripcion": "Cuándo conviene una fuente con llenador de botellas en tu oficina, bodega, escuela o gimnasio, qué necesitas para instalarla y cuánto cuesta."
+    },
+    {
+      "ruta": "/soluciones/guia-para-agua-purificada-escolar/",
+      "slug": "g9",
+      "etiqueta": "blog-escuelas",
+      "descripcion": "Agua fría y purificada para estudiantes y docentes: qué fuente conviene, cuántas necesitas y cada cuánto darles mantenimiento."
+    },
+    {
+      "ruta": "/servicio/cada-cuanto-cambiar-filtros-de-agua/",
+      "slug": "g10",
+      "etiqueta": "blog-filtros",
+      "descripcion": "Cada cuánto cambiarlos, qué filtros usamos en fuentes de cualquier marca y qué pasa si se agotan."
+    },
+    {
+      "ruta": "/servicio/mantenimiento-de-dispensadores-de-agua/",
+      "slug": "g11",
+      "etiqueta": "blog-mantenimiento",
+      "descripcion": "Cuándo le toca mantenimiento a tu fuente, qué incluye cada visita y cuánto cuesta, para fuentes de cualquier marca."
+    },
+    {
+      "ruta": "/servicio/reparacion-fuente-agua-panama/",
+      "slug": "g12",
+      "etiqueta": "blog-reparacion",
+      "descripcion": "Qué revisar antes de llamar, qué fallas reparamos y cuándo conviene más cambiar la fuente que repararla."
+    },
+    {
+      "ruta": "/servicio/instalacion-de-dispensador-de-agua-sin-errores/",
+      "slug": "g13",
+      "etiqueta": "blog-instalacion",
+      "descripcion": "Qué necesitas para instalar una fuente, cómo hacemos los puntos de agua y desagüe, y qué pasa si la quieres mover a otro lugar."
+    },
+    {
+      "ruta": "/tecnologia/por-que-el-agua-sabe-mal/",
+      "slug": "g14",
+      "etiqueta": "blog-agua-sabe-mal",
+      "descripcion": "Cloro, tanques de reserva, tuberías viejas o agua de pozo: de dónde viene el mal sabor y qué hacer en cada caso."
+    },
+    {
+      "ruta": "/calidad/certificaciones-de-purificadores-de-agua/",
+      "slug": "g15",
+      "etiqueta": "blog-certificaciones",
+      "descripcion": "Qué certifica cada sello, quién lo emite y qué pedir para comprobarlo: NSF/ANSI, CE, UL, ISO 9001 y el análisis de laboratorio del agua."
+    },
+    {
+      "ruta": "/tecnologia/guia-filtracion-industrial-agua-segura/",
+      "slug": "g16",
+      "etiqueta": "blog-industrial",
+      "descripcion": "Plantas, fábricas y edificios que necesitan tratar mucha agua: diseñamos, instalamos y damos mantenimiento a tu sistema, de principio a fin."
+    },
+    {
+      "ruta": "/cobertura/agua-purificada-panama-oeste/",
+      "slug": "g17",
+      "etiqueta": "blog-panama-oeste",
+      "descripcion": "Purificadores con instalación y mantenimiento en Panamá Oeste: qué agua llega a tu llave, qué equipo te conviene y cómo te atendemos."
+    },
+    {
+      "ruta": "/recursos/fuentes-de-agua-para-bodegas/",
+      "slug": "g18",
+      "etiqueta": "blog-bodegas",
+      "descripcion": "Calor, turnos largos y muchos trabajadores a la vez: cómo tener agua fría y purificada todo el día, sin garrafones que se acaben a mitad del turno."
+    },
+    {
+      "ruta": "/recursos/filtro-de-ducha/",
+      "slug": "g19",
+      "etiqueta": "blog-filtro-ducha",
+      "descripcion": "El filtro de ducha es para el agua con la que te bañas: menos cloro y menos impurezas en tu pelo y tu piel."
+    },
+    {
+      "ruta": "/recursos/filtro-para-toda-la-casa/",
+      "slug": "g20",
+      "etiqueta": "blog-toda-la-casa",
+      "descripcion": "Un solo sistema en la entrada de agua de tu casa, para que salga más limpia en cada llave, ducha y lavadora: sedimento, cloro y luz UV."
+    },
+    {
+      "ruta": "/recursos/agua-con-gas-en-casa/",
+      "slug": "g21",
+      "etiqueta": "blog-agua-con-gas",
+      "descripcion": "Un equipo conectado a tu tubería que te da agua purificada fría, caliente y con gas. Cómo funciona, precios y lo que debes saber."
+    }
+  ],
+  "redirecciones": [
+    {
+      "source": "/soluciones/hogar/",
+      "destination": "/soluciones/"
+    },
+    {
+      "source": "/soluciones/oficina/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/soluciones/alto-trafico/",
+      "destination": "/fuentes-de-agua/"
+    },
+    {
+      "source": "/planes/precios/",
+      "destination": "/planes/"
+    },
+    {
+      "source": "/planes/comparativa/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/suscripcion/",
+      "destination": "/planes/"
+    },
+    {
+      "source": "/planes/alquiler-opcion-a-compra/",
+      "destination": "/planes/"
+    },
+    {
+      "source": "/planes/venta/",
+      "destination": "/planes/"
+    },
+    {
+      "source": "/calidad/certificaciones/",
+      "destination": "/calidad/"
+    },
+    {
+      "source": "/tecnologia/",
+      "destination": "/equipos/ultrafiltracion/"
+    },
+    {
+      "source": "/cobertura/",
+      "destination": "/hidrotecnos/contacto/"
+    },
+    {
+      "source": "/hidrotecnos/equipo/",
+      "destination": "/hidrotecnos/"
+    },
+    {
+      "source": "/casos/",
+      "destination": "/"
+    },
+    {
+      "source": "/servicio/",
+      "destination": "/fuentes-de-agua/mantenimiento/"
+    },
+    {
+      "source": "/equipos/fuentes-touchless/",
+      "destination": "/fuentes-de-agua/mantenimiento/"
+    },
+    {
+      "source": "/planes/calculadora-garrafones/",
+      "destination": "/planes/garrafones-vs-purificador/"
+    },
+    {
+      "source": "/recursos/agua-filtrada-versus-agua-embotellada/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/servicio/como-reducir-botellones-en-oficina/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/servicio/razones-eliminar-botellones-corporativos/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/planes/ahorro-mensual-sin-botellones-empresariales/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/recursos/purificador-vs-botellones-de-agua/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/equipos/agua-fria-purificada-sin-botellon/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/servicio/como-reemplazar-botellones-de-agua/",
+      "destination": "/recursos/botellones-o-dispensador-purificador/"
+    },
+    {
+      "source": "/planes/planes-flexibles-purificacion-empresarial/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/guia-presupuesto-purificadores-agua/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/planes-mensuales-versus-compra-directa/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/guia-suscripcion-agua-purificada-oficina/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/compra-o-renta-purificador/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/alquiler-con-opcion-a-compra-agua/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/suscripcion-dispensador-de-agua-que-conviene/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/planes/alquiler-de-dispensador-de-agua-que-conviene/",
+      "destination": "/planes/alquiler-versus-compra-de-purificadores/"
+    },
+    {
+      "source": "/tecnologia/osmosis-o-ultrafiltracion-domestica/",
+      "destination": "/tecnologia/ultrafiltracion-vs-osmosis-inversa/"
+    },
+    {
+      "source": "/tecnologia/que-elimina-un-filtro-ultrafiltrante/",
+      "destination": "/tecnologia/que-es-ultrafiltracion-de-agua/"
+    },
+    {
+      "source": "/tecnologia/sistema-de-purificacion-4-etapas-conviene/",
+      "destination": "/tecnologia/que-es-ultrafiltracion-de-agua/"
+    },
+    {
+      "source": "/equipos/resena-dispensador-conectado-a-tuberia/",
+      "destination": "/tecnologia/como-funciona-dispensador-sin-botellon/"
+    },
+    {
+      "source": "/tecnologia/como-funciona-agua-purificada-empresarial/",
+      "destination": "/tecnologia/como-funciona-dispensador-sin-botellon/"
+    },
+    {
+      "source": "/equipos/tipos-de-purificadores-sin-botellon/",
+      "destination": "/tecnologia/como-funciona-dispensador-sin-botellon/"
+    },
+    {
+      "source": "/equipos/mejores-opciones-agua-residencial/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/soluciones/purificador-para-casa-con-ninos/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/equipos/mejores-dispensadores-sin-botellon-hogar/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/equipos/purificador-de-agua-panama-que-elegir/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/soluciones/como-elegir-purificador-para-casa/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/equipos/dispensador-purificador-para-hogar-como-elegir/",
+      "destination": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/"
+    },
+    {
+      "source": "/soluciones/como-calcular-consumo-agua-oficina/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/equipos/mejores-sistemas-hidratacion-empresarial/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/soluciones/beneficios-agua-filtrada-oficina/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/equipos/dispensadores-purificadores-para-empresas/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/soluciones/guia-de-hidratacion-para-oficinas-eficaz/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/equipos/dispensador-para-oficina-panama-que-elegir/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/equipos/dispensador-purificador-para-oficina/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/recursos/calculadoras/capacidad-oficina/",
+      "destination": "/soluciones/agua-purificada-para-oficinas-que-conviene/"
+    },
+    {
+      "source": "/equipos/resenas-llenadores-automaticos/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/como-elegir-bebederos-comerciales-fiables/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/mejores-equipos-para-llenar-botellas/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/guia-bebederos-plantas-industriales/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/mejores-fuentes-touchless-comerciales-panama/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/soluciones/guia-para-elegir-fuente-corporativa/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/fuente-de-agua-cual-elegir-y-por-que/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/fuente-de-agua-touchless-cuando-compensa/",
+      "destination": "/equipos/fuente-de-agua-para-alto-trafico/"
+    },
+    {
+      "source": "/equipos/como-elegir-fuente-touchless-escolar/",
+      "destination": "/soluciones/guia-para-agua-purificada-escolar/"
+    },
+    {
+      "source": "/soluciones/agua-purificada-para-escuelas/",
+      "destination": "/soluciones/guia-para-agua-purificada-escolar/"
+    },
+    {
+      "source": "/servicio/cambiar-filtro-fuente-agua/",
+      "destination": "/servicio/cada-cuanto-cambiar-filtros-de-agua/"
+    },
+    {
+      "source": "/servicio/cuanto-dura-un-filtro-purificador/",
+      "destination": "/servicio/cada-cuanto-cambiar-filtros-de-agua/"
+    },
+    {
+      "source": "/servicio/como-programar-mantenimiento-de-fuentes-de-agua/",
+      "destination": "/servicio/mantenimiento-de-dispensadores-de-agua/"
+    },
+    {
+      "source": "/servicio/guia-mantenimiento-fuentes-de-agua/",
+      "destination": "/servicio/mantenimiento-de-dispensadores-de-agua/"
+    },
+    {
+      "source": "/servicio/que-mantenimiento-necesita-fuente-touchless/",
+      "destination": "/servicio/mantenimiento-de-dispensadores-de-agua/"
+    },
+    {
+      "source": "/servicio/servicio-tecnico-purificadores-comerciales/",
+      "destination": "/servicio/mantenimiento-de-dispensadores-de-agua/"
+    },
+    {
+      "source": "/servicio/como-detectar-fugas-en-dispensadores/",
+      "destination": "/servicio/reparacion-fuente-agua-panama/"
+    },
+    {
+      "source": "/servicio/reparacion-fuentes-murales/",
+      "destination": "/servicio/reparacion-fuente-agua-panama/"
+    },
+    {
+      "source": "/calidad/evaluacion-filtros-bacterianos/",
+      "destination": "/calidad/certificaciones-de-purificadores-de-agua/"
+    },
+    {
+      "source": "/tecnologia/filtros-industriales-para-agua-como-elegirlos/",
+      "destination": "/tecnologia/guia-filtracion-industrial-agua-segura/"
+    },
+    {
+      "source": "/soluciones/hidratacion-para-plantas-industriales/",
+      "destination": "/tecnologia/guia-filtracion-industrial-agua-segura/"
+    },
+    {
+      "source": "/cobertura/hidratacion-empresarial-panama-oeste/",
+      "destination": "/cobertura/agua-purificada-panama-oeste/"
+    },
+    {
+      "source": "/casos/caso-planta-con-agua-filtrada/",
+      "destination": "/tecnologia/guia-filtracion-industrial-agua-segura/"
+    },
+    {
+      "source": "/calidad/agua-purificada-calidad-cada-dia/",
+      "destination": "/calidad/"
+    },
+    {
+      "source": "/planes/prueba-gratis-dispensador-de-agua/",
+      "destination": "/planes/"
+    },
+    {
+      "source": "/recursos/calculadoras/garrafon-vs-purificador/",
+      "destination": "/planes/garrafones-vs-purificador/"
+    }
+  ]
+}

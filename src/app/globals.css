@@ -1,0 +1,1197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Las variables de diseño se comparten con tailwind.config.ts. */
+
+:root {
+  --color-brand: #2968fe;
+  --color-brand-deep: #101828;
+  --color-brand-soft: #7aa5ff;
+  --color-brand-50: #f0f5ff;
+  --color-brand-100: #dce8ff;
+  --color-brand-200: #b8d2ff;
+  --color-brand-700: #1f56e3;
+  --color-brand-900: #0c2e8a;
+
+  --color-surface: #ffffff;
+  --color-surface-alt: #fafafb;
+  --color-surface-sunken: #f2f2f2;
+  --color-line: #eceef1;
+  --color-line-strong: #d5dae1;
+  /*
+   * La escala de texto B9: cuerpo #666666, secundario #7A808A y títulos
+   * #101828 (—color-brand-deep, que en B9 es la tinta, no el azul profundo
+   * anterior). Los valores más claros del inventario (#B6BCC6) se reservan
+   * para decoración: sobre blanco no pasan AA como texto.
+   */
+  --color-ink: #666666;
+  --color-ink-muted: #7a808a;
+  --color-ink-subtle: #7a808a;
+
+  /* Borde de tarjeta B9, un paso más frío que el separador #ECEEF1. */
+  --color-borde-suave: #e3e6ea;
+
+  --radius-sm: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-divi: 1.5rem;
+  --radius-pildora: 999px;
+  /*
+   * Radios B9: 12 px para la acción y los campos, 20–24 px para las
+   * superficies y 999 px para las píldoras, que en B9 sí son el elemento
+   * principal de la acción.
+   */
+  --radius-btn: 0.75rem;
+  --radius-panel: 1.25rem;
+
+  /* Ancho de medida: evita líneas de más de ~75 caracteres. */
+  --measure: 68ch;
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Evita que la cabecera fija tape el destino de un ancla. */
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    /*
+     * 1.55, el interlineado del cuerpo B9 (1.5–1.6 en la plantilla).
+     */
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    /*
+     * Los títulos van en la tinta B9 (#101828), casi negros, con Lato 700 y
+     * tracking negativo, como en la plantilla aprobada.
+     */
+    color: var(--color-brand-deep);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Un solo indicador de foco, visible sobre cualquier fondo.
+     WCAG 2.2 · 2.4.11 (apariencia) y 2.4.13 (no oscurecido).
+
+     ## Por qué dos anillos
+
+     Ningún color único sirve. Se puede comprobar: la tinta (#101828)
+     tiene luminancia 0,08, así que para llegar a 3:1 contra él hace falta un
+     color con luminancia ≥ 0,34, y para llegar a 3:1 contra blanco hace falta
+     ≤ 0,30. No existe un color que cumpla las dos cosas. Por eso los sistemas
+     que funcionan sobre cualquier fondo llevan dos trazos de valores opuestos.
+
+     ## Por qué `box-shadow` y no un segundo `outline`
+
+     CSS solo admite un `outline`. La tentación es usar `outline` + `box-shadow`,
+     y es lo que se probó primero: falló. Medido en el navegador, el botón de la
+     banda azul del cierre conservaba `rgba(0,0,0,0.3) 0 2px 18px` en vez del
+     halo, porque `.boton-claro` declara su propia sombra y gana. Resultado: el
+     anillo azul sobre azul profundo, invisible, que es justo el fallo que se
+     quería evitar.
+
+     Con dos `box-shadow` y `!important` el foco siempre gana, que es lo
+     correcto: el foco es un estado transitorio y debe poder con una sombra
+     decorativa.
+
+     ## El respaldo
+
+     `outline` no se usa para pintar, pero se declara para el modo de alto
+     contraste de Windows: ahí los `box-shadow` desaparecen y `forced-colors`
+     vuelve a poner un anillo del color del sistema. Sin esto, en ese modo no
+     habría indicador ninguno. */
+  :focus-visible {
+    outline: 3px solid transparent;
+    outline-offset: 0;
+    /* El orden importa, y se descubrió mirando la captura: el anillo pegado
+       al elemento tiene que contrastar con EL ELEMENTO, y el exterior con EL
+       FONDO. Con el blanco dentro y el azul fuera, el botón blanco de la banda
+       azul quedaba con un anillo blanco sobre blanco y otro azul sobre azul:
+       medido, presente en el estilo calculado y invisible en pantalla.
+
+       Al revés funciona en los tres casos:
+         · botón blanco sobre banda azul: azul pegado al botón (8:1), blanco
+           contra la banda (21:1);
+         · enlace azul sobre blanco: azul pegado (8:1), el blanco no se ve
+           pero no hace falta;
+         · tarjeta blanca sobre blanco: azul pegado (8:1), suficiente. */
+    box-shadow:
+      0 0 0 3px var(--color-brand-deep),
+      0 0 0 6px #ffffff !important;
+    border-radius: var(--radius-sm);
+  }
+
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline: 3px solid CanvasText;
+      outline-offset: 2px;
+      box-shadow: none !important;
+    }
+  }
+
+  ::selection {
+    background-color: var(--color-brand-100);
+    color: var(--color-brand-deep);
+  }
+}
+
+/* ==========================================================================
+   Componentes y utilidades de proyecto
+   ========================================================================== */
+
+@layer components {
+  .container-page {
+    /*
+     * La retícula de B9: 1280 px de ancho máximo con 48 px de relleno a los
+     * lados (24 px en móvil). En un viewport de 1440 deja 80 px de margen por
+     * lado y 1184 px de contenido, que es exactamente lo que mide la plantilla
+     * del cliente; antes era un 90 % suelto que daba 72 px de margen y 1296 de
+     * contenido, 112 px más ancho.
+     */
+    margin-inline: auto;
+    width: 100%;
+    max-width: 80rem;
+    padding-inline: 3rem;
+  }
+
+  @media (max-width: 56.25rem) {
+    .container-page {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  .measure {
+    max-width: var(--measure);
+  }
+
+  /* ========================================================================
+     Piezas tomadas del sitio actual
+     ------------------------------------------------------------------------
+     Estas clases reproducen lo que el cliente ya tiene en producción: los
+     titulares de 48 px centrados, las tarjetas de 48 px de radio, los botones
+     píldora con la flecha en un círculo y los campos redondeados del
+     formulario. Se declaran una vez para que todas las páginas hablen igual.
+     ======================================================================== */
+
+  .titulo-seccion {
+    font-size: 4rem;
+    line-height: 1.1;
+    font-weight: 700;
+    color: var(--color-brand-deep);
+    letter-spacing: -0.02em;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  @media (max-width: 47.9375rem) {
+    .titulo-seccion {
+      font-size: 2.25rem;
+    }
+  }
+
+  .subtitulo-seccion {
+    /*
+     * 22 px y 1.55, como el párrafo de entrada de las secciones B9.
+     */
+    max-width: 62.5rem;
+    margin: 1rem auto 0;
+    text-align: center;
+    font-size: 1.375rem;
+    line-height: 1.55;
+    color: var(--color-ink);
+  }
+
+  @media (max-width: 47.9375rem) {
+    .subtitulo-seccion {
+      font-size: 1.125rem;
+    }
+  }
+
+  .boton-accion {
+    /*
+     * La píldora B9: 60 px de alto, radio completo, azul de acento, la flecha
+     * dentro de un círculo de 40 px y la sombra azul de la plantilla.
+     */
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 1.125rem;
+    min-height: 3.75rem;
+    border-radius: var(--radius-pildora);
+    background-color: var(--color-brand);
+    padding: 0 0.625rem 0 2rem;
+    color: #ffffff;
+    font-size: 1.1875rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    box-shadow: 0 12px 28px rgb(41 104 254 / 0.3);
+    transition: background-color 200ms ease, transform 200ms ease,
+      box-shadow 200ms ease;
+  }
+
+  .boton-accion::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1.5px solid rgb(255 255 255 / 0.9);
+    border-radius: 9999px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E")
+      center / 1.125rem no-repeat;
+  }
+
+  .boton-accion:hover {
+    background-color: var(--color-brand-700);
+    transform: translateY(-1px);
+    box-shadow: 0 16px 36px rgb(41 104 254 / 0.4);
+  }
+
+  /* En un teléfono, la píldora envuelve su texto: con `nowrap` el texto largo
+     fija el ancho mínimo y desborda la columna. */
+  @media (max-width: 47.9375rem) {
+    .boton-accion {
+      white-space: normal;
+      padding-inline-start: 1.5rem;
+    }
+  }
+
+  /**
+   * Variante del botón de acción para la cabecera.
+   *
+   * La cabecera no es un héroe: aquí el botón acompaña al logotipo, no compite
+   * con él. Con la clase completa pedía 80 px de alto y empujaba la barra a
+   * 134, que en un portátil de 768 px de alto se come el primer pantallazo.
+   *
+   * Mide 44 px, que es el mínimo cómodo para un dedo (WCAG 2.5.5) y sigue por
+   * encima del mínimo exigible (2.5.8, 24 px).
+   */
+  .boton-cabecera {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3.125rem;
+    border-radius: var(--radius-pildora);
+    background-color: var(--color-brand);
+    padding: 0 0.5rem 0 1.5rem;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    box-shadow: 0 12px 28px rgb(41 104 254 / 0.25);
+    transition: background-color 200ms ease, transform 200ms ease;
+  }
+
+  .boton-cabecera::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    border: 1.5px solid rgb(255 255 255 / 0.9);
+    border-radius: 9999px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E")
+      center / 0.9rem no-repeat;
+  }
+
+  .boton-cabecera:hover {
+    background-color: var(--color-brand-700);
+    transform: translateY(-1px);
+  }
+
+  .boton-claro {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 1.125rem;
+    min-height: 3.75rem;
+    border-radius: var(--radius-pildora);
+    background-color: #ffffff;
+    padding: 0 0.625rem 0 2rem;
+    color: var(--color-brand);
+    font-size: 1.1875rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    box-shadow: 0 12px 28px rgb(16 24 40 / 0.18);
+    transition: background-color 200ms ease, transform 200ms ease,
+      box-shadow 200ms ease;
+  }
+
+  .boton-claro::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1.5px solid var(--color-brand);
+    border-radius: 9999px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232968FE' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E")
+      center / 1.125rem no-repeat;
+  }
+
+  .boton-claro:hover {
+    background-color: var(--color-brand-50);
+    transform: translateY(-1px);
+  }
+
+  .tarjeta-divi {
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radius-divi);
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px rgb(16 24 40 / 0.04), 0 12px 32px -16px rgb(16 24 40 / 0.1);
+  }
+
+  /* ------------------------------------------------------------------------
+     Panel: la tarjeta de la portada, para todo el sitio.
+     ------------------------------------------------------------------------
+     En la portada las tarjetas son blancas, de 20 px de radio y con el borde
+     frío #E3E6EA. El resto del sitio usaba `rounded-lg` (16 px) y el gris
+     genérico `border-line`, así que una tarjeta de la portada y una del hub de
+     equipos no se parecían. Se declara una vez aquí y se aplica con `panel`
+     allí donde haya una superficie de contenido.
+
+     `panel-tinte` es la variante sobre fondo claro, para las fichas pequeñas
+     que no deben competir con la tarjeta principal.
+
+     El hover NO va incluido: se añade con `tarjeta` solo cuando la tarjeta es
+     clicable. Una tarjeta que se levanta y no lleva a ninguna parte enseña un
+     gesto que no cumple. */
+  .panel {
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radius-panel);
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px rgb(16 24 40 / 0.04);
+  }
+
+  .panel-tinte {
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-panel);
+    background-color: var(--color-surface-alt);
+  }
+
+  /* Superficie con degradado: el blanco baja hacia el papel B9. */
+  .panel-degradado {
+    border: 1px solid var(--color-borde-suave);
+    border-radius: var(--radius-panel);
+    background-color: #ffffff;
+    background-image: linear-gradient(180deg, #ffffff 0%, #fafafb 100%);
+    box-shadow: 0 1px 2px rgb(16 24 40 / 0.04);
+  }
+
+  /* Tarjeta con veta de marca en la parte superior. Es el acento que convierte
+     una caja en una pieza del sistema: la misma veta que la tarjeta enseña al
+     pasar el puntero, pero fija y en el borde. */
+  .panel-acento {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .panel-acento::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    height: 3px;
+    background: linear-gradient(
+      90deg,
+      var(--color-brand),
+      var(--color-brand-soft)
+    );
+  }
+
+  /* Banda clara con textura.
+
+     El #FAFAFB liso de las secciones alternas se lee como un rectángulo vacío
+     en cuanto la sección es alta. Una trama de puntos al 5% le da profundidad
+     sin que se note como dibujo: a tamaño normal es una superficie ligeramente
+     viva, no un patrón.
+
+     `background-color` y `background-image` por separado, y no el atajo
+     `background`: con el atajo, el color calculado pasa a ser transparente y
+     cualquier regla que pregunte por el fondo de la banda (o un texto blanco
+     heredado) deja de saber sobre qué está pintando. */
+  .banda-tinte {
+    background-color: var(--color-surface-alt);
+  }
+
+  /* Render diferido: se aplicó, se midió y se retiró. Queda escrito por qué.
+
+     `content-visibility: auto` con `contain-intrinsic-size: auto 640px` en las
+     secciones a partir de la tercera. El navegador no puede saber cuánto mide
+     una sección antes de pintarla, así que usa la estimación y la sustituye por
+     la altura real al llegar a ella.
+
+     Medido en /equipos/ recorriendo la página entera: el documento pasaba de
+     8.302 px a 6.919 px. **1.383 px de diferencia**, con cuatro cambios de alto
+     durante el desplazamiento. Eso es el salto de barra y el contenido que se
+     mueve bajo el dedo, que es lo que la guía advierte al exigir el tamaño
+     estimado. A cambio ahorraba el primer trazado de secciones que el visitante
+     tarda varios segundos en alcanzar.
+
+     Con CLS en 0, el intercambio es malo: se cambia una métrica perfecta por un
+     defecto visible. El sitio ya difiere lo que pesa, que son las imágenes.
+  */
+
+  /* Zoom lento de la fotografía al pasar por la tarjeta.
+
+     La tarjeta ya se levanta con `tarjeta`; esto añade que la foto respire, que
+     es lo que hace que una rejilla se sienta viva en lugar de estática. El
+     4% es deliberadamente pequeño: más se nota como salto, y el texto de al
+     lado no se mueve.
+
+     Solo actúa dentro de `.tarjeta`, así que ninguna imagen suelta se mueve, y
+     la regla global de `prefers-reduced-motion` deja la transición en cero para
+     quien pide menos movimiento. */
+  .foto-zoom {
+    transition: transform 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .tarjeta:hover .foto-zoom,
+  .tarjeta:focus-within .foto-zoom {
+    transform: scale(1.04);
+  }
+
+  /* Botón secundario.
+
+     La portada tiene un solo botón por bloque, y por eso `boton-accion` basta.
+     En las páginas interiores hay dos acciones a la vez (escribir o ver la
+     solución, por ejemplo) y las dos no pueden ser píldoras azules: la segunda
+     pasa a contorno. Comparte alto, radio y tipografía con el principal, así
+     que la pareja se lee como una jerarquía y no como dos estilos distintos. */
+  .boton-secundario {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+    min-height: 3.25rem;
+    /* Píldora blanca con borde, como las pestañas de planes de B9 (.ptab). */
+    border: 1.5px solid var(--color-line-strong);
+    border-radius: var(--radius-pildora);
+    background-color: #ffffff;
+    padding: 0 1.5rem;
+    color: var(--color-brand-deep);
+    font-size: 1.0625rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    text-align: center;
+    transition: background-color 200ms ease, transform 200ms ease,
+      border-color 200ms ease;
+  }
+
+  .boton-secundario:hover {
+    background-color: var(--color-brand-50);
+    border-color: var(--color-brand);
+    transform: translateY(-1px);
+  }
+
+  /* El formulario de contacto B9: tarjeta blanca, etiquetas en tinta y
+     campos con borde #D5DAE1 de 12 px de radio. */
+  .formulario-divi label,
+  .formulario-divi p {
+    color: var(--color-ink);
+  }
+
+  .formulario-divi input,
+  .formulario-divi textarea,
+  .formulario-divi select {
+    border-radius: var(--radius-btn) !important;
+    border-color: var(--color-line-strong) !important;
+    background-color: #ffffff !important;
+    padding: 0.9rem 1.1rem !important;
+    color: #333333 !important;
+  }
+
+  .formulario-divi input::placeholder,
+  .formulario-divi textarea::placeholder {
+    color: var(--color-ink-subtle) !important;
+  }
+
+  .formulario-divi .text-ink-subtle {
+    color: var(--color-ink-subtle) !important;
+  }
+
+  .formulario-divi .text-danger {
+    color: var(--color-danger, #b91c1c) !important;
+  }
+
+  .formulario-divi .bg-danger-bg {
+    background-color: #fef2f2 !important;
+  }
+
+  .formulario-divi button[type="submit"] {
+    width: 100%;
+    border-radius: var(--radius-pildora) !important;
+    background-color: var(--color-brand) !important;
+    padding: 1rem 1.5rem !important;
+    box-shadow: 0 12px 28px rgb(41 104 254 / 0.3);
+  }
+
+  .formulario-divi button[type="submit"]:hover {
+    background-color: var(--color-brand-700) !important;
+  }
+
+  /* Enlaces del menú superpuesto: grandes, en tinta B9. */
+  .enlace-menu {
+    display: block;
+    padding: 0.55rem 1rem;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-brand-deep);
+    transition: background-color 300ms ease, color 300ms ease;
+  }
+
+  .enlace-menu:hover,
+  .enlace-menu:focus-visible {
+    background-color: var(--color-brand-50);
+    color: var(--color-brand);
+  }
+
+  @media (max-width: 47.9375rem) {
+    .enlace-menu {
+      font-size: 2rem;
+    }
+  }
+
+  /*
+   * Subenlaces del menú: las líneas de producto bajo su hub.
+   *
+   * Van en píldora y a un tercio del tamaño del enlace padre, para que se lean
+   * como una subsección y no compitan con la navegación principal. El borde y el
+   * fondo tenue los separan del resto sin añadir una línea divisoria más, que ya
+   * hay entre grupos.
+   */
+  .enlace-menu-sub {
+    display: inline-block;
+    border: 1px solid var(--color-brand-200);
+    border-radius: 9999px;
+    background-color: var(--color-brand-50);
+    padding: 0.4rem 0.9rem;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--color-brand);
+    transition: background-color 250ms ease, border-color 250ms ease;
+  }
+
+  .enlace-menu-sub:hover,
+  .enlace-menu-sub:focus-visible {
+    border-color: var(--color-brand);
+    background-color: var(--color-brand-100);
+  }
+
+  @media (max-width: 47.9375rem) {
+    .enlace-menu-sub {
+      font-size: 0.875rem;
+      padding: 0.35rem 0.75rem;
+    }
+  }
+
+  /* Enlace dentro de un párrafo: subrayado siempre visible, en el azul B9. */
+  .link-inline {
+    color: var(--color-brand);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .link-inline:hover {
+    color: var(--color-brand-700);
+  }
+
+  /* Zona táctil.
+
+     En un teléfono el dedo no apunta: cubre unos 9 mm, y un enlace de `text-sm`
+     mide 17 px de alto. Se falla. Estos dos mínimos garantizan el área de toque
+     sin tocar el tamaño del texto, que sigue siendo el que es.
+
+       · `.toque`: 44 px. Controles: botones, migas de pan, cabecera,
+                          llamadas a la acción. Es la medida que da la norma
+                          para un dedo (WCAG 2.5.5) y la que usa cualquier
+                          interfaz que se maneje de pie.
+       · `.toque-lista`: 36 px. Listas densas de enlaces, como las cinco
+                          columnas del pie. Con 44 px por enlace el pie pasaría
+                          de una pantalla a dos, y el enlace dejaría de parecer
+                          parte de una lista.
+
+     Los dos superan con holgura el mínimo de la norma (WCAG 2.5.8, 24 px) y
+     dejan separación de sobra para que las áreas de dos enlaces contiguos no se
+     solapen, que es la otra mitad de esa regla.
+
+     `inline-flex` y no `block`: así el enlace conserva el ancho de su texto y
+     la lista se sigue leyendo como una lista. En un botón el ancho lo pone el
+     relleno; en un enlace de lista, lo pone el texto. */
+  .toque {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+
+  .toque-lista {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.25rem;
+  }
+
+  /* Deslizador de rango.
+
+     Un `<input type="range">` de serie mide 8 px de alto, y la zona de arrastre
+     es la caja del elemento: en un teléfono hay que acertarle a una franja de
+     8 px. Aquí la caja crece a 44 px para el dedo mientras la pista visible se
+     queda en 8 px, y el pulgar crece a 24 px, que es lo que de verdad se agarra.
+
+     Las dos partes hay que dibujarlas a mano, en WebKit y en Firefox, porque
+     `appearance: none` quita también las del sistema. */
+  .deslizador {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 2.75rem;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .deslizador::-webkit-slider-runnable-track {
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--color-brand-100);
+  }
+
+  .deslizador::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    margin-top: -0.5rem;
+    height: 1.5rem;
+    width: 1.5rem;
+    border: 2px solid var(--color-surface);
+    border-radius: 9999px;
+    background: var(--color-brand);
+    box-shadow: 0 1px 4px rgb(15 23 42 / 0.35);
+  }
+
+  .deslizador::-moz-range-track {
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--color-brand-100);
+  }
+
+  .deslizador::-moz-range-thumb {
+    height: 1.5rem;
+    width: 1.5rem;
+    border: 2px solid var(--color-surface);
+    border-radius: 9999px;
+    background: var(--color-brand);
+    box-shadow: 0 1px 4px rgb(15 23 42 / 0.35);
+  }
+
+  /* Tarjeta interactiva.
+
+     El gesto no es solo que suba: aparece una veta de marca en la base que crece
+     desde la izquierda. Eso es lo que convierte el paso del cursor en un cambio
+     de estado (algo que empieza y termina) en lugar de un salto, que es lo que
+     hacía antes.
+
+     Se escribe una vez y se aplica con `tarjeta` en todo el sitio: catorce
+     tarjetas repitiendo las mismas cuatro clases es catorce sitios donde se
+     puede quedar una atrás.
+
+     Quien pida menos movimiento no la ve: la regla de `prefers-reduced-motion`
+     de este mismo archivo deja las transiciones a cero. */
+  .tarjeta {
+    position: relative;
+    transition:
+      transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      border-color 400ms ease;
+  }
+
+  .tarjeta:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-brand-200);
+    box-shadow:
+      0 4px 8px rgb(41 104 254 / 0.08),
+      0 24px 48px -20px rgb(41 104 254 / 0.25);
+  }
+
+  .tarjeta::after {
+    content: "";
+    position: absolute;
+    /*
+     * La veta llega hasta la esquina y dobla con el marco.
+
+     * La técnica es un elemento de altura completa que se enmascara a sí
+     * mismo: el ::after mide 16 px de alto (el radio de la tarjeta) con las
+     * dos esquinas inferiores redondeadas a ese mismo radio, y solo pinta sus
+     * 3 px inferiores (el degradado va anclado abajo con `no-repeat`).
+
+     * Así la curva del propio elemento es geométricamente exacta —un cuarto de
+     * círculo de 16 px— y la franja pintada la sigue hasta el extremo. Los
+     * intentos anteriores fallaron por una regla del navegador: a un elemento
+     * de 3 px de alto no se le puede pedir un radio de 16 px, porque el motor
+     * reduce la curva proporcionalmente para que las esquinas no se solapen.
+     */
+    inset-inline: 0;
+    inset-block-end: 0;
+    height: var(--radius-panel);
+    border-radius: 0 0 var(--radius-panel) var(--radius-panel);
+    background:
+      linear-gradient(90deg, var(--color-brand), var(--color-brand-soft))
+        bottom / 100% 3px no-repeat;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 500ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+
+  .tarjeta:hover::after {
+    transform: scaleX(1);
+  }
+
+  /* Banda que se monta sobre lo anterior.
+
+     Es la transición entre secciones: las bandas con fondo se levantan sobre el
+     blanco con las esquinas de arriba redondeadas y una sombra suave, así que la
+     página se lee como una pila de cartas en lugar de como un corte seco tras
+     otro.
+
+     La regla es una sola (todas las bandas con fondo se montan) y por eso
+     funciona: si se aplicara a unas sí y a otras no, parecería un descuido en
+     lugar de una decisión. Las secciones blancas de en medio se quedan planas,
+     que es justo lo que hace que las bandas se distingan.
+
+     `padding-block-start` compensa el margen negativo: sin él, el contenido
+     quedaría pegado al borde redondeado. */
+  .banda {
+    position: relative;
+    z-index: 10;
+    margin-block-start: -2.5rem;
+    padding-block-start: 2.5rem;
+    border-start-start-radius: 1.5rem;
+    border-start-end-radius: 1.5rem;
+    box-shadow: 0 -14px 36px -24px rgb(15 23 42 / 0.28);
+  }
+
+  /* Detalle que se despliega al pasar el cursor.
+
+     La ficha de equipo enseña foto, nombre y precio. El resto de sus datos
+     aparece al pasar por encima: la tarjeta **cambia de contenido**, no solo de
+     posición, y la rejilla se queda limpia mientras no la miras.
+
+     Se anima con `grid-template-rows: 0fr → 1fr`, que es la forma de llegar
+     hasta una altura automática sin fijarla en píxeles. El hijo necesita
+     `overflow: hidden` y `min-height: 0` para que el recorte funcione.
+
+     Dos cosas que no se pueden olvidar:
+
+      · **`focus-within` además de `hover`.** Quien navegue con el teclado tiene
+        que poder llegar al detalle; si no, la información existe y es
+        inalcanzable.
+      · **En pantallas sin cursor, siempre visible.** Un móvil no tiene hover
+        que esperar, así que ahí el detalle se enseña de entrada. Esconderlo
+        sería dejar datos fuera del alcance en la mitad del tráfico. */
+  .revela {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .revela > * {
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  .tarjeta:hover .revela,
+  .tarjeta:focus-within .revela {
+    grid-template-rows: 1fr;
+  }
+
+  @media (hover: none) {
+    .revela {
+      grid-template-rows: 1fr;
+    }
+  }
+
+  /* Contenido editorial que llega desde WordPress: su HTML trae sus propias
+     etiquetas y hay que darle estilo sin contaminar el resto del sitio. */
+  .prose-editorial {
+    color: var(--color-ink);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  .prose-editorial h2 {
+    margin-block: 2.75rem 1rem;
+    font-size: 1.625rem;
+    font-weight: 700;
+    line-height: 1.25;
+    scroll-margin-top: 6.5rem;
+  }
+
+  .prose-editorial h3 {
+    margin-block: 2rem 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .prose-editorial p,
+  .prose-editorial ul,
+  .prose-editorial ol {
+    margin-block: 1.125rem;
+  }
+
+  .prose-editorial ul {
+    list-style: disc;
+    padding-inline-start: 1.5rem;
+  }
+
+  .prose-editorial ol {
+    list-style: decimal;
+    padding-inline-start: 1.5rem;
+  }
+
+  .prose-editorial li {
+    margin-block: 0.4rem;
+  }
+
+  .prose-editorial li::marker {
+    color: var(--color-brand);
+  }
+
+  .prose-editorial a {
+    color: var(--color-brand);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .prose-editorial strong {
+    font-weight: 700;
+    color: var(--color-brand-deep);
+  }
+
+  .prose-editorial img {
+    margin-block: 1.75rem;
+    border-radius: var(--radius-lg);
+    height: auto;
+    max-width: 100%;
+    /*
+     * Tope de altura para las imágenes verticales del cuerpo heredado.
+     *
+     * El export de WordPress trae capturas de móvil y fotos en retrato que,
+     * con el ancho completo del artículo, medían más de 1.600 px de alto: una
+     * sola imagen ocupaba dos pantallas y partía la lectura. A 32rem (512 px)
+     * caben dentro de un viewport de portátil y siguen viéndose enteras, porque
+     * `height: auto` mantiene la proporción.
+     */
+    max-height: 32rem;
+    object-fit: contain;
+  }
+
+  .prose-editorial blockquote {
+    margin-block: 1.75rem;
+    border-inline-start: 4px solid var(--color-brand-200);
+    padding-inline-start: 1.25rem;
+    color: var(--color-ink-muted);
+  }
+
+  .prose-editorial table {
+    width: 100%;
+    margin-block: 1.75rem;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    /*
+     * Tablas del contenido heredado que no caben en un teléfono: en vez de
+     * desbordar la página, la tabla misma se desplaza en horizontal dentro
+     * de su ancho. El contenido del cliente se sirve tal cual; solo cambia
+     * el andamiaje que lo sostiene.
+     */
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .prose-editorial th,
+  .prose-editorial td {
+    border: 1px solid var(--color-line);
+    padding: 0.6rem 0.85rem;
+    text-align: start;
+  }
+
+  .prose-editorial th {
+    background-color: var(--color-surface-alt);
+    font-weight: 700;
+  }
+
+  /* La clase .sr-only de Tailwind ya cubre el contenido solo para lectores de
+     pantalla; aquí no hace falta redefinirla. */
+}
+
+/* ==========================================================================
+   Banner de consentimiento
+   --------------------------------------------------------------------------
+   El banner se renderiza en el HTML inicial, no cuando termina la hidratación.
+   Eso importa por dos motivos:
+
+     1. Deja de ser el elemento que determina el Largest Contentful Paint. Al
+        aparecer tarde, Lighthouse lo elegía como el elemento más grande de la
+        página y su tiempo de aparición se convertía en el LCP del hub. Pintado
+        desde el principio, compite con el resto del contenido.
+     2. Quien ya decidió (aceptando o rechazando) no ve un parpadeo: el script en
+        línea del layout lee la cookie antes de que se pinte nada y marca el
+        <html>, y esta regla lo esconde de inmediato.
+   ========================================================================== */
+
+html[data-consent="decidido"] [data-consent-banner] {
+  display: none;
+}
+
+/* El pie se pega a la última sección, sea blanca o azul: el margen de 48 px
+   dejaba una franja blanca entre una sección azul y el pie azul, y otra entre
+   el pie y el fondo. Sin margen, el azul de la sección y el del pie son uno.
+   La regla de la portada queda sin efecto, pero no molesta. */
+body:has([data-hero]) footer {
+  margin-top: 0;
+}
+
+
+/* ==========================================================================
+   Sellos de certificación
+   --------------------------------------------------------------------------
+   Entrada escalonada y realce al pasar el puntero. Son cinco logotipos
+   decorativos que están en el primer pantallazo: se animan con CSS para no
+   añadir hidratación a la ruta más crítica del sitio.
+
+   `backwards` y no `both`: con `both`, el último fotograma se queda aplicado y
+   gana sobre el `transform` del hover, así que los sellos entrarían bien y
+   después no responderían al puntero.
+   ========================================================================== */
+
+@keyframes sello-entra {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* La animación se declara dentro de `no-preference` y no fuera con una
+   cancelación dentro de `reduce`.
+   
+   Es la diferencia que marca la guía: declarar la animación para todo el mundo
+   y anularla después deja, en el camino de `reduce`, una animación comprimida
+   con su retardo intacto. Aquí quien pide menos movimiento no llega a tener
+   animación nunca, y ve los sellos desde el primer fotograma. */
+@media (prefers-reduced-motion: no-preference) {
+  .sello {
+    animation: sello-entra 620ms cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
+  }
+}
+
+.sello-marca {
+  transition:
+    transform 320ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    filter 320ms ease;
+}
+
+.sello:hover .sello-marca {
+  transform: translateY(-3px) scale(1.09);
+  filter: saturate(1.25) drop-shadow(0 6px 14px rgb(41 104 254 / 0.28));
+}
+
+/* El nombre aparece al pasar el puntero o al llegar con el teclado. Va en
+   posición absoluta para que no empuje el contenido de al lado. */
+.sello-nombre {
+  opacity: 0;
+  transform: translate(-50%, 3px);
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.sello:hover .sello-nombre,
+.grupo-sellos:focus-visible .sello-nombre {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Sombra suave permanente: sobre la fotografía del héroe, los sellos son azul
+   profundo y sin ella se funden con las zonas grises de la imagen. No es
+   decoración: es lo que los mantiene legibles en cualquier punto del recorte. */
+.sello-marca {
+  filter: drop-shadow(0 1px 2px rgb(255 255 255 / 0.65));
+}
+
+.grupo-sellos:focus-visible .sello-marca {
+  transform: translateY(-3px) scale(1.09);
+  filter: saturate(1.25) drop-shadow(0 6px 14px rgb(41 104 254 / 0.28));
+}
+
+/* ==========================================================================
+   Movimiento
+   --------------------------------------------------------------------------
+   Dos capas, y las dos empiezan por lo mismo: si el visitante pide menos
+   movimiento, no hay animación ninguna y el contenido está visible desde el
+   primer fotograma.
+
+   La regla anterior anulaba las animaciones con `animation-duration: 0.01ms`
+   en un selector universal. La guía de la plataforma lo desaconseja de forma
+   explícita: una animación comprimida a 0,01 ms no queda quieta, se convierte
+   en un salto, y además deja el retardo intacto, que es lo que hacía
+   desaparecer los sellos durante medio segundo. Aquí cada animación se anula
+   en su propia regla, dentro de `prefers-reduced-motion`, y no hay una regla
+   global que comprima nada.
+   ========================================================================== */
+
+@keyframes aparece {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* La aparición de entrada.
+   Se anima solo `opacity` y `transform`, que son las dos propiedades que el
+   navegador puede resolver en el compositor sin recalcular el layout.
+
+   El estado inicial (oculto) se aplica **solo** cuando el script ha puesto
+   `data-animaciones="si"` en el documento. Sin JavaScript no hay atributo, no
+   hay regla, y nada se esconde: eso es lo que impide que un fallo del script
+   deje la página en blanco. */
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-animaciones="si"] [data-aparece]:not([data-visible]) {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  html[data-animaciones="si"] [data-aparece][data-visible] {
+    animation: aparece 620ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+    /* `--i` lo pone el componente con la posición entre hermanos, cortado a
+       ocho. Tope de 480 ms: más tiempo y el visitante cree que la página va
+       lenta. */
+    animation-delay: calc(var(--i, 0) * 60ms);
+  }
+}
+
+/* Quien pide menos movimiento: ni transición ni animación, y visible. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-aparece] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  /* El desplazamiento al pasar el puntero es movimiento espacial: se apaga.
+     El cambio de color y de fondo no es movimiento y se conserva, que es lo que
+     mantiene la respuesta visual de un botón sin moverlo. */
+  .tarjeta,
+  .tarjeta:hover,
+  .boton-accion:hover,
+  .boton-claro:hover,
+  .boton-secundario:hover,
+  .tarjeta:hover .foto-zoom,
+  .tarjeta:focus-within .foto-zoom,
+  .sello:hover .sello-marca {
+    transform: none !important;
+  }
+
+  .foto-zoom,
+  .tarjeta,
+  .tarjeta::after {
+    transition: none !important;
+  }
+
+  .sello {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .sello-nombre {
+    transition: none !important;
+  }
+}
+
+/* Evitar que el ancho intrínseco de los filtros y los títulos ensanche
+   la cuadrícula de dos columnas en teléfonos pequeños. */
+@media (max-width: 359px) {
+  .pa-home .cinco > div,
+  .pa-osmosis .x-filter {
+    min-width: 0;
+  }
+
+  .pa-home .cinco b {
+    font-size: min(36px, 10vw);
+  }
+
+  .pa-home .cinco h4,
+  .pa-osmosis .x-filter h3 {
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Ajustar los títulos al ancho disponible en las dos tarjetas por fila. */
+@media (max-width: 520px) {
+  .pa-calidad .x-cards.q-serv em {
+    font-size: min(6.5vw, 34px) !important;
+    white-space: normal;
+  }
+}
+
+/* Calidad: repartir el ancho según los datos cuando no caben las columnas fijas. */
+@media (max-width: 459px) {
+  .pa-calidad .q-two > div {
+    width: 100%;
+  }
+
+  .pa-calidad .q-panel .q-two .q-tw table.q-t {
+    table-layout: auto;
+    font-size: 14px;
+  }
+
+  .pa-calidad .q-panel .q-two .q-tw table.q-t :is(th, td) {
+    width: auto;
+    min-width: 0;
+    padding-inline: 3px;
+  }
+}

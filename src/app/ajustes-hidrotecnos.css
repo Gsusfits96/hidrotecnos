@@ -1,0 +1,457 @@
+/* Mantener el encuadre de la portada original también en móvil. */
+.pa-mostrador .op-img {
+  aspect-ratio: 1320 / 879;
+  object-fit: cover;
+}
+
+:is(.pa-osmosis, .pa-ultrafiltracion) img[data-foto="portada"] {
+  aspect-ratio: 1400 / 999;
+  object-fit: contain;
+}
+
+/* Mostrar la cabeza completa en el recorte 16:10 de la foto de Plumita. */
+.pa-home .oA-c[href="/equipos/plumita/"] img {
+  object-position: center top !important;
+}
+
+/* Mantener el dispensador completo sin recortar el rostro a su izquierda. */
+@media (min-width: 901px) {
+  .pa-home .hero .foto.f3 {
+    object-position: 88% 80%;
+    height: min(493px, 50vw - 30px) !important;
+  }
+}
+
+/* Al pasar a dos columnas, el título y los botones deben quedar a la
+   izquierda de la foto, incluso antes de que quepa el ancho de 1184 px. */
+@media (min-width: 901px) and (max-width: 1223px) {
+  .pa-home .hero .c {
+    container-type: inline-size;
+    padding-top: 64px;
+    min-height: min(556px, 50vw + 33px);
+  }
+
+  .pa-home .hero .c > * {
+    max-width: 50%;
+  }
+
+  .pa-home .hero h1 {
+    font-size: 7cqw;
+    line-height: 1.07;
+  }
+
+  .pa-home .hero .eye {
+    font-size: clamp(12px, 1.39cqw, 13.5px);
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1139px) {
+  .pa-home .hero .acc {
+    gap: 12px;
+  }
+
+  .pa-home .hero .acc .btn {
+    padding-left: 2cqw;
+    gap: 1cqw;
+    font-size: min(1.66cqw, 18px);
+  }
+
+  .pa-home .hero .acc .alt {
+    padding: 16px 2cqw;
+    font-size: min(1.66cqw, 18px);
+  }
+}
+
+/* Revisión del 14 de diciembre. La página de Planes y las guías también
+   usan .f-card y .p1, pero no forman parte de estos cuatro ajustes. */
+@media (min-width: 1024px) {
+  :is(.pa-home, .pa-soluciones) .f-card .f-ben {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 14px 0;
+  }
+
+  :is(.pa-home, .pa-soluciones) .f-card .f-price {
+    margin-top: 0 !important;
+    margin-bottom: 14px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    min-height: 63px;
+    border-top: 1px solid #e3e6ea;
+    padding-top: 12px;
+  }
+
+  :is(.pa-home, .pa-soluciones) .f-card .f-btn {
+    margin-top: 0 !important;
+  }
+
+  :is(.pa-home, .pa-soluciones) .f-card .f-more {
+    margin: 0;
+  }
+
+  .pa-soluciones .x-hero .p1 {
+    grid-template-columns: minmax(0, 560px) 470px !important;
+    justify-content: center;
+    gap: 24px !important;
+  }
+
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg {
+    height: 380px !important;
+    padding-bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: visible;
+  }
+
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg img {
+    max-width: none !important;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg img:is([alt*="cisne"], [alt^="Plumita"]) {
+    width: 100% !important;
+    height: auto !important;
+    transform: scale(1.3);
+    transform-origin: center bottom;
+  }
+
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg img[alt*="mostrador"] {
+    height: 290px !important;
+    width: auto !important;
+  }
+
+  /* El max-height del HTML se calcula después de restar el espacio
+     de la etiqueta «Más pedido», que solo aparece en mostrador. */
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg:has(> img[alt*="de piso"]) {
+    padding-top: 0;
+  }
+
+  :is(.pa-osmosis, .pa-ultrafiltracion) .x-eqimg img[alt*="de piso"] {
+    height: 380px !important;
+    width: auto !important;
+  }
+
+  .pa-fuente-venta .x-herofoto img {
+    transform: scale(1.1);
+    transform-origin: center 50%;
+  }
+
+  /* Las fotos nuevas ya tienen un recorte ajustado al equipo. */
+  .pa-fuente-venta .x-hero .x-herofoto {
+    overflow: clip visible;
+  }
+
+  /* La ilustración abarca desde el título hasta la garantía. Las
+     especificaciones, empezando por Capacidad, conservan su columna. */
+  .pa-fuente-venta .x-ficha > div {
+    display: grid;
+    grid-template-columns: calc(50% - 56px) minmax(0, 1fr);
+    row-gap: 20px;
+    align-items: stretch;
+  }
+
+  .pa-fuente-venta .x-ficha .x-lead {
+    display: contents;
+  }
+
+  .pa-fuente-venta .x-ficha .x-lead > * {
+    grid-column: 2;
+  }
+
+  .pa-fuente-venta .x-ficha div:has(> img[data-foto="lado"]) {
+    grid-column: 1;
+    grid-row: 2 / 5;
+    min-height: 0;
+  }
+
+  .pa-fuente-venta .x-ficha img[data-foto="lado"] {
+    padding: 0;
+  }
+
+  .pa-calidad #fichas [data-fp="piso"] .md-card img {
+    height: 380px;
+  }
+}
+
+/* La fuente y el purificador conservan el mismo eje en la ficha frontal. */
+.pa-fuentes .uf-diagrama {
+  display: block;
+  position: relative;
+  width: min(100%, 472px);
+  aspect-ratio: 1740 / 2660;
+}
+
+.pa-fuentes .pa-main .x-ficha .uf-diagrama img[data-foto="lado"] {
+  height: 100% !important;
+  min-height: 0 !important;
+  padding: 0;
+}
+
+@media (max-width: 919px) {
+  .pa-fuentes .uf-diagrama {
+    max-width: 390px;
+  }
+}
+
+.pa-fuentes .uf-diagrama button,
+.pa-fuentes #uf-cartuchos {
+  display: none;
+}
+
+@supports selector(:popover-open) {
+  /* El área pulsable coincide con el purificador bajo la fuente. */
+  .pa-fuentes .uf-diagrama button {
+    display: block;
+    position: absolute;
+    inset: 63% 1% 1% 29%;
+    border-radius: 10px;
+    cursor: zoom-in;
+  }
+
+  .pa-fuentes .uf-diagrama button svg,
+  .pa-fuentes #uf-cartuchos button {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #fff;
+    color: #2968fe;
+    box-shadow: 0 2px 12px #10182826;
+  }
+
+  .pa-fuentes .uf-diagrama button svg {
+    right: calc(100% + 4px);
+    top: calc(50% - 22px);
+    padding: 11px;
+  }
+
+  .pa-fuentes .uf-diagrama button:is(:hover, :focus-visible) svg {
+    background: #2968fe;
+    color: white;
+  }
+
+  .pa-fuentes #uf-cartuchos:popover-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+    background: transparent;
+    width: min(800px, 100vw - 24px, (100dvh - 120px) * 800 / 620);
+  }
+
+  .pa-fuentes #uf-cartuchos::backdrop {
+    background: #101828bf;
+  }
+
+  .pa-fuentes #uf-cartuchos button {
+    bottom: calc(100% + 10px);
+    right: 0;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .pa-fuentes #uf-cartuchos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    background: white;
+  }
+}
+
+/* La fuente y su purificador comparten una sola ficha centrada. */
+.pa-calidad #fichas [data-fp="fuente"] .md-card img {
+  height: clamp(390px, 112vw, 620px);
+}
+
+/* Equipos y Soluciones, revisión del 16 de diciembre. */
+@media (min-width: 1024px) {
+  .pa-equipos .pq-grid .pq-foto {
+    box-sizing: border-box;
+    height: 470px !important;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .pa-equipos .pq-grid .pq-foto img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center bottom;
+  }
+
+  /* La hoja importada fija 170px con !important y puede cargarse después. */
+  div:where(.pa-soluciones) div:where(.pa-body) div:where(.pa-main) .e-comp .f-compare .f-pics img,
+  .pa-soluciones .e-comp .f-compare .f-pics img {
+    height: 340px !important;
+    width: 100% !important;
+    object-fit: contain !important;
+    object-position: center bottom;
+  }
+
+  .pa-soluciones .f-compare .f-pics td {
+    vertical-align: bottom;
+  }
+
+  .pa-soluciones .e-comp .f-compare .f-pics td:first-of-type {
+    padding-inline: 3px;
+  }
+}
+
+/* La Plumita con las puertas abiertas necesita una columna más ancha.
+   La foto, el texto y el botón comparten el centro de cada columna. */
+.pa-equipos .pq-grid .pq-card {
+  align-items: center;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@media (min-width: 1101px) {
+  .pa-equipos #lista-equipos {
+    max-width: 1280px;
+  }
+
+  .pa-equipos .pq-grid {
+    grid-template-columns: 1.3fr repeat(3, 1fr);
+    gap: 0 24px;
+  }
+
+  .pa-equipos .pq-grid .pq-foto.ancha {
+    width: calc(100% + 16px);
+  }
+
+  .pa-equipos .pq-grid .pq-card h2 {
+    font-size: min(1.76vw, 22px);
+  }
+
+  .pa-equipos .pq-grid .pq-card p {
+    max-width: 270px;
+  }
+
+  .pa-equipos .pq-grid .pq-card .pq-btn {
+    width: min(20.5vw, 266px);
+    padding-inline: 8px;
+    font-size: clamp(15px, 1.32vw, 16px);
+    align-self: center;
+  }
+}
+
+/* Los cinco cartuchos comparten el alto del marco, incluso cuando
+   las fotos de origen tienen proporciones ligeramente distintas. */
+:is(.pa-fuentes .x-filters, .pa .n-filters) :is(.x-art, .n-art) {
+  height: 243px !important;
+}
+
+:is(.pa-fuentes .x-filters, .pa .n-filters) :is(.x-art .x-cart, .n-art .n-cart) {
+  height: 100% !important;
+  width: min(38%, 70px) !important;
+  object-fit: contain;
+}
+
+:is(.pa-fuentes .x-filters, .pa .n-filters) :is(.x-zoom, .n-zoom) {
+  max-width: 52%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+@media (max-width: 767px) {
+  .pa-fuentes .x-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 14px;
+  }
+
+  :is(.pa-fuentes .x-filters, .pa .n-filters) :is(.x-art, .n-art) {
+    height: 210px !important;
+  }
+
+  .pa-fuentes .x-filters .x-filter:last-child,
+  .pa .n-filters .n-filter:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 7px);
+    justify-self: center;
+  }
+}
+
+/* Con tres equipos por fila, dos columnas de la cuadrícula por etapa
+   permiten centrar las dos últimas sin desplazar sus imágenes. */
+@media (min-width: 768px) and (max-width: 1100px) {
+  .pa-fuentes .x-filters,
+  .pa-soluciones .n-filters {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    --ancho-etapa: span 2;
+    --inicio-cuarta: 2;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  :is(.pa-home, .pa-ultrafiltracion) .n-filters {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    --ancho-etapa: span 2;
+    --inicio-cuarta: 2;
+  }
+}
+
+@media (min-width: 768px) {
+  .pa-fuentes .x-filters .x-filter,
+  .pa .n-filters .n-filter {
+    grid-column-end: var(--ancho-etapa, auto);
+  }
+
+  .pa-fuentes .x-filters .x-filter:nth-child(4),
+  .pa .n-filters .n-filter:nth-child(4) {
+    grid-column-start: var(--inicio-cuarta, auto);
+  }
+}
+
+/* Un título o una medida de dos líneas reserva el mismo espacio en
+   todas las tarjetas de su fila, sin fijar alturas para los textos. */
+@supports (grid-template-rows: subgrid) {
+  .pa-fuentes .x-filters .x-filter,
+  .pa .n-filters .n-filter,
+  .pa-equipos .pq-grid .pq-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+    align-items: start;
+    justify-items: center;
+  }
+
+  @media (max-width: 1100px) {
+    .pa-equipos .pq-grid .pq-card {
+      display: flex;
+      align-items: center;
+      grid-row: auto;
+    }
+  }
+
+  .pa-fuentes .x-filter b,
+  .pa .n-filter b {
+    text-wrap: balance;
+  }
+}
+
+/* Con dos columnas, adaptar las dos líneas del título al espacio que
+   queda junto a la foto. A partir de 1102 px ya caben los 560 px. */
+@media (min-width: 901px) and (max-width: 1101px) {
+  .pa-soluciones .x-hero .p1 .p1-txt {
+    width: 100%;
+    max-width: 560px;
+    container-type: inline-size;
+  }
+
+  .pa-soluciones .x-hero .p1 h1 {
+    font-size: min(64px, 11.35cqw) !important;
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "generado_desde": "content/wp-export/posts.json",
+  "criterio": "Hogar y oficina no son «quien podria leerlo» sino «para quien esta escrito». Los articulos transversales (tecnologia, mantenimiento, calidad) quedan como «ambos» y aparecen en las dos ramas del blog.",
+  "conteo": {
+    "hogar": 7,
+    "oficina": 32,
+    "ambos": 38
+  },
+  "posts": {
+    "dispensador-purificador-para-hogar-como-elegir": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «hogar»",
+      "titulo": "Dispensador purificador de agua para hogar: cómo elegir",
+      "grupo": "equipos"
+    },
+    "dispensador-purificador-para-oficina": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficina»",
+      "titulo": "Dispensador purificador para oficina: qué mirar",
+      "grupo": "equipos"
+    },
+    "fuente-de-agua-touchless-cuando-compensa": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Fuente de agua touchless: cuándo compensa",
+      "grupo": "equipos"
+    },
+    "sistema-de-purificacion-4-etapas-conviene": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Sistema de purificación 4 etapas: ¿conviene?",
+      "grupo": "tecnologia"
+    },
+    "que-es-ultrafiltracion-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Qué es ultrafiltración de agua y cómo funciona",
+      "grupo": "tecnologia"
+    },
+    "mantenimiento-de-dispensadores-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Mantenimiento de dispensadores de agua",
+      "grupo": "servicio"
+    },
+    "instalacion-de-dispensador-de-agua-sin-errores": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Instalación de dispensador de agua sin errores",
+      "grupo": "servicio"
+    },
+    "alquiler-de-dispensador-de-agua-que-conviene": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Alquiler de dispensador de agua: qué conviene",
+      "grupo": "planes"
+    },
+    "suscripcion-dispensador-de-agua-que-conviene": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Suscripción dispensador de agua: qué conviene",
+      "grupo": "planes"
+    },
+    "alquiler-con-opcion-a-compra-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Alquiler con opción a compra purificador de agua",
+      "grupo": "planes"
+    },
+    "prueba-gratis-dispensador-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Prueba gratis de dispensador de agua purificada",
+      "grupo": "planes"
+    },
+    "agua-purificada-para-oficinas-que-conviene": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficinas»",
+      "titulo": "Agua purificada para oficinas: qué conviene",
+      "grupo": "soluciones"
+    },
+    "agua-purificada-para-escuelas": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «escuelas»",
+      "titulo": "Agua purificada para escuelas: qué evaluar",
+      "grupo": "soluciones"
+    },
+    "hidratacion-para-plantas-industriales": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «plantas»",
+      "titulo": "Hidratación para plantas industriales sin fallos",
+      "grupo": "soluciones"
+    },
+    "fuente-de-agua-cual-elegir-y-por-que": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Fuente de agua: cuál elegir y por qué",
+      "grupo": "equipos"
+    },
+    "como-reemplazar-botellones-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo reemplazar botellones de agua sin complicarte",
+      "grupo": "servicio"
+    },
+    "agua-fria-purificada-sin-botellon": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Agua fría purificada sin botellón: ¿vale la pena?",
+      "grupo": "equipos"
+    },
+    "osmosis-o-ultrafiltracion-domestica": {
+      "audiencia": "hogar",
+      "motivo": "excepcion declarada",
+      "titulo": "Ósmosis o ultrafiltración doméstica: qué elegir",
+      "grupo": "tecnologia"
+    },
+    "servicio-tecnico-purificadores-comerciales": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «comerciales»",
+      "titulo": "Servicio técnico para purificadores comerciales",
+      "grupo": "servicio"
+    },
+    "como-elegir-purificador-para-casa": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «casa»",
+      "titulo": "Cómo elegir purificador para casa sin fallar",
+      "grupo": "soluciones"
+    },
+    "purificador-vs-botellones-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Purificador vs botellones de agua: qué conviene",
+      "grupo": "recursos"
+    },
+    "dispensador-para-oficina-panama-que-elegir": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficina»",
+      "titulo": "Dispensador para oficina Panamá: qué elegir",
+      "grupo": "equipos"
+    },
+    "purificador-de-agua-panama-que-elegir": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Purificador de agua Panamá: qué elegir",
+      "grupo": "equipos"
+    },
+    "cada-cuanto-cambiar-filtros-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cada cuánto cambiar filtros de agua",
+      "grupo": "servicio"
+    },
+    "guia-de-hidratacion-para-oficinas-eficaz": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficinas»",
+      "titulo": "Guía de hidratación para oficinas eficaz",
+      "grupo": "soluciones"
+    },
+    "reparacion-fuente-agua-panama": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Reparación fuente agua Panamá: qué revisar",
+      "grupo": "servicio"
+    },
+    "purificadores-de-agua-para-hogares-cual-elegir": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «hogares»",
+      "titulo": "Purificadores de agua para hogares: cuál elegir",
+      "grupo": "soluciones"
+    },
+    "ultrafiltracion-vs-osmosis-inversa": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Ultrafiltración vs ósmosis inversa",
+      "grupo": "tecnologia"
+    },
+    "agua-purificada-panama-oeste": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Agua purificada Panamá Oeste sin complicaciones",
+      "grupo": "cobertura"
+    },
+    "mejores-dispensadores-sin-botellon-hogar": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «hogar»",
+      "titulo": "Mejores dispensadores sin botellón para hogar",
+      "grupo": "equipos"
+    },
+    "dispensadores-purificadores-para-empresas": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «empresas»",
+      "titulo": "Dispensadores purificadores para empresas",
+      "grupo": "equipos"
+    },
+    "cuanto-dura-un-filtro-purificador": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "¿Cuánto dura un filtro purificador de agua?",
+      "grupo": "servicio"
+    },
+    "compra-o-renta-purificador": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Compra o renta purificador: elige bien",
+      "grupo": "planes"
+    },
+    "botellones-o-dispensador-purificador": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Botellones o dispensador purificador: qué conviene",
+      "grupo": "recursos"
+    },
+    "como-elegir-fuente-touchless-escolar": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «escolar»",
+      "titulo": "Cómo elegir una fuente touchless escolar",
+      "grupo": "equipos"
+    },
+    "guia-suscripcion-agua-purificada-oficina": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía de suscripción de agua purificada en oficina",
+      "grupo": "planes"
+    },
+    "guia-para-elegir-fuente-corporativa": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía para elegir fuente corporativa: 7 claves",
+      "grupo": "soluciones"
+    },
+    "mejores-fuentes-touchless-comerciales-panama": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Mejores fuentes touchless comerciales en Panamá",
+      "grupo": "equipos"
+    },
+    "tipos-de-purificadores-sin-botellon": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Tipos de purificadores sin botellón para elegir",
+      "grupo": "equipos"
+    },
+    "como-funciona-dispensador-sin-botellon": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo funciona un dispensador sin botellón",
+      "grupo": "tecnologia"
+    },
+    "ahorro-mensual-sin-botellones-empresariales": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Ahorro mensual sin botellones empresariales",
+      "grupo": "planes"
+    },
+    "como-funciona-agua-purificada-empresarial": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo funciona el agua purificada empresarial",
+      "grupo": "tecnologia"
+    },
+    "planes-mensuales-versus-compra-directa": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Planes mensuales versus compra directa: cuál elegir",
+      "grupo": "planes"
+    },
+    "resena-dispensador-conectado-a-tuberia": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Reseña de dispensador conectado a tubería",
+      "grupo": "equipos"
+    },
+    "fuente-de-agua-para-alto-trafico": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «alto-trafico»",
+      "titulo": "Cómo elegir una fuente de agua para alto tráfico",
+      "grupo": "equipos"
+    },
+    "beneficios-agua-filtrada-oficina": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficina»",
+      "titulo": "Beneficios del agua filtrada en la oficina",
+      "grupo": "soluciones"
+    },
+    "mejores-sistemas-hidratacion-empresarial": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Mejores sistemas de hidratación empresarial",
+      "grupo": "equipos"
+    },
+    "que-mantenimiento-necesita-fuente-touchless": {
+      "audiencia": "ambos",
+      "motivo": "sin marca de audiencia",
+      "titulo": "Qué mantenimiento necesita una fuente touchless",
+      "grupo": "servicio"
+    },
+    "guia-bebederos-plantas-industriales": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía para bebederos en plantas industriales",
+      "grupo": "equipos"
+    },
+    "mejores-equipos-para-llenar-botellas": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «llenar-botellas»",
+      "titulo": "Mejores equipos para llenar botellas en 2026",
+      "grupo": "equipos"
+    },
+    "filtros-industriales-para-agua-como-elegirlos": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Filtros industriales para agua: cómo elegirlos",
+      "grupo": "tecnologia"
+    },
+    "por-que-el-agua-sabe-mal": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Por qué el agua sabe mal y cómo solucionarlo",
+      "grupo": "tecnologia"
+    },
+    "razones-eliminar-botellones-corporativos": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "7 razones para eliminar botellones corporativos",
+      "grupo": "servicio"
+    },
+    "como-elegir-bebederos-comerciales-fiables": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «comerciales»",
+      "titulo": "Cómo elegir bebederos comerciales fiables",
+      "grupo": "equipos"
+    },
+    "agua-purificada-calidad-cada-dia": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Agua purificada: calidad que se nota cada día",
+      "grupo": "calidad"
+    },
+    "como-reducir-botellones-en-oficina": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficina»",
+      "titulo": "Cómo reducir botellones en la oficina",
+      "grupo": "servicio"
+    },
+    "guia-mantenimiento-fuentes-de-agua": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía de mantenimiento de fuentes de agua",
+      "grupo": "servicio"
+    },
+    "purificador-para-casa-con-ninos": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «casa»",
+      "titulo": "Cómo elegir un purificador para casa con niños",
+      "grupo": "soluciones"
+    },
+    "caso-planta-con-agua-filtrada": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Caso: planta con agua filtrada y operación segura",
+      "grupo": "casos"
+    },
+    "hidratacion-empresarial-panama-oeste": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Hidratación empresarial en Panamá Oeste fiable",
+      "grupo": "cobertura"
+    },
+    "resenas-llenadores-automaticos": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «llenadores»",
+      "titulo": "Reseñas de llenadores automáticos fiables",
+      "grupo": "equipos"
+    },
+    "resenas-llenadores-automaticos-2": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «llenadores»",
+      "titulo": "Reseñas de llenadores automáticos fiables",
+      "grupo": "equipos"
+    },
+    "como-calcular-consumo-agua-oficina": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «oficina»",
+      "titulo": "Cómo calcular el consumo de agua en oficina",
+      "grupo": "soluciones"
+    },
+    "alquiler-versus-compra-de-purificadores": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Alquiler versus compra de purificadores ¿qué conviene?",
+      "grupo": "planes"
+    },
+    "guia-filtracion-industrial-agua-segura": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía de filtración industrial para agua segura",
+      "grupo": "tecnologia"
+    },
+    "cambiar-filtro-fuente-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo cambiar filtro fuente de agua correctamente",
+      "grupo": "servicio"
+    },
+    "agua-filtrada-versus-agua-embotellada": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Agua filtrada versus agua embotellada ¿cuál conviene?",
+      "grupo": "recursos"
+    },
+    "como-programar-mantenimiento-de-fuentes-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo programar mantenimiento de fuentes de agua",
+      "grupo": "servicio"
+    },
+    "certificaciones-de-purificadores-de-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Certificaciones de purificadores de agua fiables",
+      "grupo": "calidad"
+    },
+    "guia-presupuesto-purificadores-agua": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Guía para presupuesto de purificadores de agua",
+      "grupo": "planes"
+    },
+    "que-elimina-un-filtro-ultrafiltrante": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Qué elimina un filtro ultrafiltrante de agua",
+      "grupo": "tecnologia"
+    },
+    "mejores-opciones-agua-residencial": {
+      "audiencia": "hogar",
+      "motivo": "palabra clave «residencial»",
+      "titulo": "Mejores opciones de agua residencial para tu hogar",
+      "grupo": "equipos"
+    },
+    "planes-flexibles-purificacion-empresarial": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «empresarial»",
+      "titulo": "Planes flexibles de purificación empresarial",
+      "grupo": "planes"
+    },
+    "reparacion-fuentes-murales": {
+      "audiencia": "oficina",
+      "motivo": "excepcion declarada",
+      "titulo": "Reparación de fuentes murales: cuándo actuar",
+      "grupo": "servicio"
+    },
+    "guia-para-agua-purificada-escolar": {
+      "audiencia": "oficina",
+      "motivo": "palabra clave «escolar»",
+      "titulo": "Guía para agua purificada escolar segura",
+      "grupo": "soluciones"
+    },
+    "evaluacion-filtros-bacterianos": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Evaluación de filtros bacterianos para agua segura",
+      "grupo": "calidad"
+    },
+    "como-detectar-fugas-en-dispensadores": {
+      "audiencia": "ambos",
+      "motivo": "excepcion declarada",
+      "titulo": "Cómo detectar fugas en dispensadores sin parar el servicio",
+      "grupo": "servicio"
+    }
+  }
+}

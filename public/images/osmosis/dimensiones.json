@@ -1,0 +1,72 @@
+[
+  {
+    "archivo": "mostrador.webp",
+    "ancho": 579,
+    "alto": 600,
+    "bytes": 10254,
+    "nota": "equipo de mostrador, blanco"
+  },
+  {
+    "archivo": "sistema-bajo-fregador.webp",
+    "ancho": 800,
+    "alto": 600,
+    "bytes": 20344,
+    "nota": "sistema de 5 etapas bajo el fregador, con grifo"
+  },
+  {
+    "archivo": "gama-completa.webp",
+    "ancho": 900,
+    "alto": 507,
+    "bytes": 16962,
+    "nota": "los tres equipos en fila"
+  },
+  {
+    "archivo": "etapa-4-membrana.webp",
+    "ancho": 289,
+    "alto": 1000,
+    "bytes": 28916,
+    "nota": "membrana de ósmosis inversa"
+  },
+  {
+    "archivo": "piso.webp",
+    "ancho": 171,
+    "alto": 600,
+    "bytes": 8734,
+    "nota": "equipo de piso, gris"
+  },
+  {
+    "archivo": "etapa-2-carbon.webp",
+    "ancho": 283,
+    "alto": 1000,
+    "bytes": 39636,
+    "nota": "cartucho de carbón activado granular"
+  },
+  {
+    "archivo": "etapa-5-postfiltro.webp",
+    "ancho": 281,
+    "alto": 1000,
+    "bytes": 34474,
+    "nota": "postfiltro de carbón"
+  },
+  {
+    "archivo": "etapa-6-mineralizador.webp",
+    "ancho": 289,
+    "alto": 1000,
+    "bytes": 23190,
+    "nota": "postfiltro mineralizador, opcional"
+  },
+  {
+    "archivo": "etapa-1-sedimento.webp",
+    "ancho": 288,
+    "alto": 1000,
+    "bytes": 34042,
+    "nota": "cartucho de sedimento 5 micras"
+  },
+  {
+    "archivo": "etapa-3-sedimento.webp",
+    "ancho": 288,
+    "alto": 1000,
+    "bytes": 34128,
+    "nota": "cartucho de sedimento 1 micra"
+  }
+]

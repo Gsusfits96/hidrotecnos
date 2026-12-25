@@ -1,0 +1,64 @@
+# Dependencias y compilación
+node_modules/
+.pnp
+.pnp.js
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*.log
+
+# Entorno y herramientas locales
+.DS_Store
+.env*
+!.env.example
+*.pem
+*.key
+.vercel/
+.codewhale/
+/.tools/
+/skills-lock.json
+
+# Entregas y copias locales
+/output/
+/brand/
+/Webpage Nuevo Diseno/
+/Fichas Tecnicas */
+/content/imagenes/
+/content/fuentes/
+/content/wp-export/html/
+/content/wp-export/site-index.json
+/content/wp-export/taxonomy.json
+/content/*.md
+/content/*.csv
+/content/INFORME-*.json
+/audit/raw/
+/audit/capturas*/
+/audit/*.md
+/audit/out-*.txt
+/audit/tecnico.json
+*.wpress
+*.sql
+*.sql.gz
+*.bundle
+*.zip
+*.tar
+*.tar.gz
+/*.pdf
+/*.mp4
+/*.mov
+/*.jpeg
+/*.jpg
+/*.png
+/*.avif
+/*.webp
+/*.heic
+
+# Utilidades locales para procesar los originales
+/scripts/importa-aprobadas.mjs
+/scripts/importa-imagenes-osmosis.mjs
+/scripts/prepara-fotos-equipo.py
+/scripts/comprime-video.sh

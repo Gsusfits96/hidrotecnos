@@ -1,0 +1,881 @@
+{
+  "generado_desde": "https://hidrotecnos.com/wp-json/wp/v2",
+  "grupos": {
+    "servicio": {
+      "hub": "/servicio/",
+      "label": "Servicio y mantenimiento"
+    },
+    "calidad": {
+      "hub": "/calidad/",
+      "label": "Calidad y evidencia"
+    },
+    "tecnologia": {
+      "hub": "/tecnologia/",
+      "label": "Tecnologia"
+    },
+    "planes": {
+      "hub": "/planes/",
+      "label": "Planes"
+    },
+    "cobertura": {
+      "hub": "/cobertura/",
+      "label": "Cobertura"
+    },
+    "casos": {
+      "hub": "/casos/",
+      "label": "Casos"
+    },
+    "equipos": {
+      "hub": "/equipos/",
+      "label": "Equipos"
+    },
+    "soluciones": {
+      "hub": "/soluciones/",
+      "label": "Soluciones"
+    },
+    "recursos": {
+      "hub": "/recursos/",
+      "label": "Recursos"
+    }
+  },
+  "posts": [
+    {
+      "id": 1,
+      "old_url": "https://hidrotecnos.com/uncategorized/hello-world/",
+      "old_path": "/uncategorized/hello-world/",
+      "title": "Hello world!",
+      "date": "2026-03-15",
+      "group": "DROP",
+      "new_path": null,
+      "decision": "eliminar (post por defecto de WordPress, sin contenido)"
+    },
+    {
+      "id": 2097,
+      "old_url": "https://hidrotecnos.com/uncategorized/dispensador-purificador-para-hogar-como-elegir/",
+      "old_path": "/uncategorized/dispensador-purificador-para-hogar-como-elegir/",
+      "title": "Dispensador purificador de agua para hogar: cómo elegir",
+      "date": "2026-05-28",
+      "group": "equipos",
+      "new_path": "/equipos/dispensador-purificador-para-hogar-como-elegir/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2099,
+      "old_url": "https://hidrotecnos.com/uncategorized/dispensador-purificador-para-oficina/",
+      "old_path": "/uncategorized/dispensador-purificador-para-oficina/",
+      "title": "Dispensador purificador para oficina: qué mirar",
+      "date": "2026-05-29",
+      "group": "equipos",
+      "new_path": "/equipos/dispensador-purificador-para-oficina/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2101,
+      "old_url": "https://hidrotecnos.com/uncategorized/fuente-de-agua-touchless-cuando-compensa/",
+      "old_path": "/uncategorized/fuente-de-agua-touchless-cuando-compensa/",
+      "title": "Fuente de agua touchless: cuándo compensa",
+      "date": "2026-05-30",
+      "group": "equipos",
+      "new_path": "/equipos/fuente-de-agua-touchless-cuando-compensa/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2108,
+      "old_url": "https://hidrotecnos.com/uncategorized/sistema-de-purificacion-4-etapas-conviene/",
+      "old_path": "/uncategorized/sistema-de-purificacion-4-etapas-conviene/",
+      "title": "Sistema de purificación 4 etapas: ¿conviene?",
+      "date": "2026-05-31",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/sistema-de-purificacion-4-etapas-conviene/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2110,
+      "old_url": "https://hidrotecnos.com/uncategorized/que-es-ultrafiltracion-de-agua/",
+      "old_path": "/uncategorized/que-es-ultrafiltracion-de-agua/",
+      "title": "Qué es ultrafiltración de agua y cómo funciona",
+      "date": "2026-06-01",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/que-es-ultrafiltracion-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2112,
+      "old_url": "https://hidrotecnos.com/uncategorized/mantenimiento-de-dispensadores-de-agua/",
+      "old_path": "/uncategorized/mantenimiento-de-dispensadores-de-agua/",
+      "title": "Mantenimiento de dispensadores de agua",
+      "date": "2026-06-02",
+      "group": "servicio",
+      "new_path": "/servicio/mantenimiento-de-dispensadores-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2114,
+      "old_url": "https://hidrotecnos.com/uncategorized/instalacion-de-dispensador-de-agua-sin-errores/",
+      "old_path": "/uncategorized/instalacion-de-dispensador-de-agua-sin-errores/",
+      "title": "Instalación de dispensador de agua sin errores",
+      "date": "2026-06-03",
+      "group": "servicio",
+      "new_path": "/servicio/instalacion-de-dispensador-de-agua-sin-errores/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2123,
+      "old_url": "https://hidrotecnos.com/uncategorized/alquiler-de-dispensador-de-agua-que-conviene/",
+      "old_path": "/uncategorized/alquiler-de-dispensador-de-agua-que-conviene/",
+      "title": "Alquiler de dispensador de agua: qué conviene",
+      "date": "2026-06-04",
+      "group": "planes",
+      "new_path": "/planes/alquiler-de-dispensador-de-agua-que-conviene/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2125,
+      "old_url": "https://hidrotecnos.com/uncategorized/suscripcion-dispensador-de-agua-que-conviene/",
+      "old_path": "/uncategorized/suscripcion-dispensador-de-agua-que-conviene/",
+      "title": "Suscripción dispensador de agua: qué conviene",
+      "date": "2026-06-05",
+      "group": "planes",
+      "new_path": "/planes/suscripcion-dispensador-de-agua-que-conviene/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2127,
+      "old_url": "https://hidrotecnos.com/uncategorized/alquiler-con-opcion-a-compra-agua/",
+      "old_path": "/uncategorized/alquiler-con-opcion-a-compra-agua/",
+      "title": "Alquiler con opción a compra purificador de agua",
+      "date": "2026-06-06",
+      "group": "planes",
+      "new_path": "/planes/alquiler-con-opcion-a-compra-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2133,
+      "old_url": "https://hidrotecnos.com/uncategorized/prueba-gratis-dispensador-de-agua/",
+      "old_path": "/uncategorized/prueba-gratis-dispensador-de-agua/",
+      "title": "Prueba gratis de dispensador de agua purificada",
+      "date": "2026-06-07",
+      "group": "planes",
+      "new_path": "/planes/prueba-gratis-dispensador-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2135,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-purificada-para-oficinas-que-conviene/",
+      "old_path": "/uncategorized/agua-purificada-para-oficinas-que-conviene/",
+      "title": "Agua purificada para oficinas: qué conviene",
+      "date": "2026-06-08",
+      "group": "soluciones",
+      "new_path": "/soluciones/agua-purificada-para-oficinas-que-conviene/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2138,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-purificada-para-escuelas/",
+      "old_path": "/uncategorized/agua-purificada-para-escuelas/",
+      "title": "Agua purificada para escuelas: qué evaluar",
+      "date": "2026-06-09",
+      "group": "soluciones",
+      "new_path": "/soluciones/agua-purificada-para-escuelas/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2140,
+      "old_url": "https://hidrotecnos.com/uncategorized/hidratacion-para-plantas-industriales/",
+      "old_path": "/uncategorized/hidratacion-para-plantas-industriales/",
+      "title": "Hidratación para plantas industriales sin fallos",
+      "date": "2026-06-10",
+      "group": "soluciones",
+      "new_path": "/soluciones/hidratacion-para-plantas-industriales/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2143,
+      "old_url": "https://hidrotecnos.com/uncategorized/fuente-de-agua-cual-elegir-y-por-que/",
+      "old_path": "/uncategorized/fuente-de-agua-cual-elegir-y-por-que/",
+      "title": "Fuente de agua: cuál elegir y por qué",
+      "date": "2026-06-11",
+      "group": "equipos",
+      "new_path": "/equipos/fuente-de-agua-cual-elegir-y-por-que/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2145,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-reemplazar-botellones-de-agua/",
+      "old_path": "/uncategorized/como-reemplazar-botellones-de-agua/",
+      "title": "Cómo reemplazar botellones de agua sin complicarte",
+      "date": "2026-06-12",
+      "group": "servicio",
+      "new_path": "/servicio/como-reemplazar-botellones-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2154,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-fria-purificada-sin-botellon/",
+      "old_path": "/uncategorized/agua-fria-purificada-sin-botellon/",
+      "title": "Agua fría purificada sin botellón: ¿vale la pena?",
+      "date": "2026-06-14",
+      "group": "equipos",
+      "new_path": "/equipos/agua-fria-purificada-sin-botellon/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2157,
+      "old_url": "https://hidrotecnos.com/uncategorized/osmosis-o-ultrafiltracion-domestica/",
+      "old_path": "/uncategorized/osmosis-o-ultrafiltracion-domestica/",
+      "title": "Ósmosis o ultrafiltración doméstica: qué elegir",
+      "date": "2026-06-16",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/osmosis-o-ultrafiltracion-domestica/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2159,
+      "old_url": "https://hidrotecnos.com/uncategorized/servicio-tecnico-purificadores-comerciales/",
+      "old_path": "/uncategorized/servicio-tecnico-purificadores-comerciales/",
+      "title": "Servicio técnico para purificadores comerciales",
+      "date": "2026-06-18",
+      "group": "servicio",
+      "new_path": "/servicio/servicio-tecnico-purificadores-comerciales/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2161,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-elegir-purificador-para-casa/",
+      "old_path": "/uncategorized/como-elegir-purificador-para-casa/",
+      "title": "Cómo elegir purificador para casa sin fallar",
+      "date": "2026-06-20",
+      "group": "soluciones",
+      "new_path": "/soluciones/como-elegir-purificador-para-casa/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2163,
+      "old_url": "https://hidrotecnos.com/uncategorized/purificador-vs-botellones-de-agua/",
+      "old_path": "/uncategorized/purificador-vs-botellones-de-agua/",
+      "title": "Purificador vs botellones de agua: qué conviene",
+      "date": "2026-06-22",
+      "group": "recursos",
+      "new_path": "/recursos/purificador-vs-botellones-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2165,
+      "old_url": "https://hidrotecnos.com/uncategorized/dispensador-para-oficina-panama-que-elegir/",
+      "old_path": "/uncategorized/dispensador-para-oficina-panama-que-elegir/",
+      "title": "Dispensador para oficina Panamá: qué elegir",
+      "date": "2026-06-24",
+      "group": "equipos",
+      "new_path": "/equipos/dispensador-para-oficina-panama-que-elegir/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2167,
+      "old_url": "https://hidrotecnos.com/uncategorized/purificador-de-agua-panama-que-elegir/",
+      "old_path": "/uncategorized/purificador-de-agua-panama-que-elegir/",
+      "title": "Purificador de agua Panamá: qué elegir",
+      "date": "2026-06-26",
+      "group": "equipos",
+      "new_path": "/equipos/purificador-de-agua-panama-que-elegir/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2169,
+      "old_url": "https://hidrotecnos.com/uncategorized/cada-cuanto-cambiar-filtros-de-agua/",
+      "old_path": "/uncategorized/cada-cuanto-cambiar-filtros-de-agua/",
+      "title": "Cada cuánto cambiar filtros de agua",
+      "date": "2026-06-28",
+      "group": "servicio",
+      "new_path": "/servicio/cada-cuanto-cambiar-filtros-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2171,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-de-hidratacion-para-oficinas-eficaz/",
+      "old_path": "/uncategorized/guia-de-hidratacion-para-oficinas-eficaz/",
+      "title": "Guía de hidratación para oficinas eficaz",
+      "date": "2026-06-30",
+      "group": "soluciones",
+      "new_path": "/soluciones/guia-de-hidratacion-para-oficinas-eficaz/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2173,
+      "old_url": "https://hidrotecnos.com/uncategorized/reparacion-fuente-agua-panama/",
+      "old_path": "/uncategorized/reparacion-fuente-agua-panama/",
+      "title": "Reparación fuente agua Panamá: qué revisar",
+      "date": "2026-07-02",
+      "group": "servicio",
+      "new_path": "/servicio/reparacion-fuente-agua-panama/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2175,
+      "old_url": "https://hidrotecnos.com/uncategorized/purificadores-de-agua-para-hogares-cual-elegir/",
+      "old_path": "/uncategorized/purificadores-de-agua-para-hogares-cual-elegir/",
+      "title": "Purificadores de agua para hogares: cuál elegir",
+      "date": "2026-07-04",
+      "group": "soluciones",
+      "new_path": "/soluciones/purificadores-de-agua-para-hogares-cual-elegir/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2177,
+      "old_url": "https://hidrotecnos.com/uncategorized/ultrafiltracion-vs-osmosis-inversa/",
+      "old_path": "/uncategorized/ultrafiltracion-vs-osmosis-inversa/",
+      "title": "Ultrafiltración vs ósmosis inversa",
+      "date": "2026-07-06",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/ultrafiltracion-vs-osmosis-inversa/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2179,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-purificada-panama-oeste/",
+      "old_path": "/uncategorized/agua-purificada-panama-oeste/",
+      "title": "Agua purificada Panamá Oeste sin complicaciones",
+      "date": "2026-07-08",
+      "group": "cobertura",
+      "new_path": "/cobertura/agua-purificada-panama-oeste/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2181,
+      "old_url": "https://hidrotecnos.com/uncategorized/mejores-dispensadores-sin-botellon-hogar/",
+      "old_path": "/uncategorized/mejores-dispensadores-sin-botellon-hogar/",
+      "title": "Mejores dispensadores sin botellón para hogar",
+      "date": "2026-07-10",
+      "group": "equipos",
+      "new_path": "/equipos/mejores-dispensadores-sin-botellon-hogar/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2183,
+      "old_url": "https://hidrotecnos.com/uncategorized/dispensadores-purificadores-para-empresas/",
+      "old_path": "/uncategorized/dispensadores-purificadores-para-empresas/",
+      "title": "Dispensadores purificadores para empresas",
+      "date": "2026-07-12",
+      "group": "equipos",
+      "new_path": "/equipos/dispensadores-purificadores-para-empresas/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2185,
+      "old_url": "https://hidrotecnos.com/uncategorized/cuanto-dura-un-filtro-purificador/",
+      "old_path": "/uncategorized/cuanto-dura-un-filtro-purificador/",
+      "title": "¿Cuánto dura un filtro purificador de agua?",
+      "date": "2026-07-14",
+      "group": "servicio",
+      "new_path": "/servicio/cuanto-dura-un-filtro-purificador/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2187,
+      "old_url": "https://hidrotecnos.com/uncategorized/compra-o-renta-purificador/",
+      "old_path": "/uncategorized/compra-o-renta-purificador/",
+      "title": "Compra o renta purificador: elige bien",
+      "date": "2026-07-16",
+      "group": "planes",
+      "new_path": "/planes/compra-o-renta-purificador/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2189,
+      "old_url": "https://hidrotecnos.com/uncategorized/botellones-o-dispensador-purificador/",
+      "old_path": "/uncategorized/botellones-o-dispensador-purificador/",
+      "title": "Botellones o dispensador purificador: qué conviene",
+      "date": "2026-07-18",
+      "group": "recursos",
+      "new_path": "/recursos/botellones-o-dispensador-purificador/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2191,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-elegir-fuente-touchless-escolar/",
+      "old_path": "/uncategorized/como-elegir-fuente-touchless-escolar/",
+      "title": "Cómo elegir una fuente touchless escolar",
+      "date": "2026-07-20",
+      "group": "equipos",
+      "new_path": "/equipos/como-elegir-fuente-touchless-escolar/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2193,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-suscripcion-agua-purificada-oficina/",
+      "old_path": "/uncategorized/guia-suscripcion-agua-purificada-oficina/",
+      "title": "Guía de suscripción de agua purificada en oficina",
+      "date": "2026-07-22",
+      "group": "planes",
+      "new_path": "/planes/guia-suscripcion-agua-purificada-oficina/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2195,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-para-elegir-fuente-corporativa/",
+      "old_path": "/uncategorized/guia-para-elegir-fuente-corporativa/",
+      "title": "Guía para elegir fuente corporativa: 7 claves",
+      "date": "2026-07-24",
+      "group": "soluciones",
+      "new_path": "/soluciones/guia-para-elegir-fuente-corporativa/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2197,
+      "old_url": "https://hidrotecnos.com/uncategorized/mejores-fuentes-touchless-comerciales-panama/",
+      "old_path": "/uncategorized/mejores-fuentes-touchless-comerciales-panama/",
+      "title": "Mejores fuentes touchless comerciales en Panamá",
+      "date": "2026-07-26",
+      "group": "equipos",
+      "new_path": "/equipos/mejores-fuentes-touchless-comerciales-panama/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2200,
+      "old_url": "https://hidrotecnos.com/uncategorized/tipos-de-purificadores-sin-botellon/",
+      "old_path": "/uncategorized/tipos-de-purificadores-sin-botellon/",
+      "title": "Tipos de purificadores sin botellón para elegir",
+      "date": "2026-07-28",
+      "group": "equipos",
+      "new_path": "/equipos/tipos-de-purificadores-sin-botellon/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2202,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-funciona-dispensador-sin-botellon/",
+      "old_path": "/uncategorized/como-funciona-dispensador-sin-botellon/",
+      "title": "Cómo funciona un dispensador sin botellón",
+      "date": "2026-07-30",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/como-funciona-dispensador-sin-botellon/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2204,
+      "old_url": "https://hidrotecnos.com/uncategorized/ahorro-mensual-sin-botellones-empresariales/",
+      "old_path": "/uncategorized/ahorro-mensual-sin-botellones-empresariales/",
+      "title": "Ahorro mensual sin botellones empresariales",
+      "date": "2026-08-01",
+      "group": "planes",
+      "new_path": "/planes/ahorro-mensual-sin-botellones-empresariales/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2206,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-funciona-agua-purificada-empresarial/",
+      "old_path": "/uncategorized/como-funciona-agua-purificada-empresarial/",
+      "title": "Cómo funciona el agua purificada empresarial",
+      "date": "2026-08-03",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/como-funciona-agua-purificada-empresarial/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2208,
+      "old_url": "https://hidrotecnos.com/uncategorized/planes-mensuales-versus-compra-directa/",
+      "old_path": "/uncategorized/planes-mensuales-versus-compra-directa/",
+      "title": "Planes mensuales versus compra directa: cuál elegir",
+      "date": "2026-08-05",
+      "group": "planes",
+      "new_path": "/planes/planes-mensuales-versus-compra-directa/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2210,
+      "old_url": "https://hidrotecnos.com/uncategorized/resena-dispensador-conectado-a-tuberia/",
+      "old_path": "/uncategorized/resena-dispensador-conectado-a-tuberia/",
+      "title": "Reseña de dispensador conectado a tubería",
+      "date": "2026-08-07",
+      "group": "equipos",
+      "new_path": "/equipos/resena-dispensador-conectado-a-tuberia/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2212,
+      "old_url": "https://hidrotecnos.com/uncategorized/fuente-de-agua-para-alto-trafico/",
+      "old_path": "/uncategorized/fuente-de-agua-para-alto-trafico/",
+      "title": "Cómo elegir una fuente de agua para alto tráfico",
+      "date": "2026-08-09",
+      "group": "equipos",
+      "new_path": "/equipos/fuente-de-agua-para-alto-trafico/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2214,
+      "old_url": "https://hidrotecnos.com/uncategorized/beneficios-agua-filtrada-oficina/",
+      "old_path": "/uncategorized/beneficios-agua-filtrada-oficina/",
+      "title": "Beneficios del agua filtrada en la oficina",
+      "date": "2026-08-11",
+      "group": "soluciones",
+      "new_path": "/soluciones/beneficios-agua-filtrada-oficina/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2216,
+      "old_url": "https://hidrotecnos.com/uncategorized/mejores-sistemas-hidratacion-empresarial/",
+      "old_path": "/uncategorized/mejores-sistemas-hidratacion-empresarial/",
+      "title": "Mejores sistemas de hidratación empresarial",
+      "date": "2026-08-13",
+      "group": "equipos",
+      "new_path": "/equipos/mejores-sistemas-hidratacion-empresarial/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2218,
+      "old_url": "https://hidrotecnos.com/uncategorized/que-mantenimiento-necesita-fuente-touchless/",
+      "old_path": "/uncategorized/que-mantenimiento-necesita-fuente-touchless/",
+      "title": "Qué mantenimiento necesita una fuente touchless",
+      "date": "2026-08-15",
+      "group": "servicio",
+      "new_path": "/servicio/que-mantenimiento-necesita-fuente-touchless/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2220,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-bebederos-plantas-industriales/",
+      "old_path": "/uncategorized/guia-bebederos-plantas-industriales/",
+      "title": "Guía para bebederos en plantas industriales",
+      "date": "2026-08-17",
+      "group": "equipos",
+      "new_path": "/equipos/guia-bebederos-plantas-industriales/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2222,
+      "old_url": "https://hidrotecnos.com/uncategorized/mejores-equipos-para-llenar-botellas/",
+      "old_path": "/uncategorized/mejores-equipos-para-llenar-botellas/",
+      "title": "Mejores equipos para llenar botellas en 2026",
+      "date": "2026-08-19",
+      "group": "equipos",
+      "new_path": "/equipos/mejores-equipos-para-llenar-botellas/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2224,
+      "old_url": "https://hidrotecnos.com/uncategorized/filtros-industriales-para-agua-como-elegirlos/",
+      "old_path": "/uncategorized/filtros-industriales-para-agua-como-elegirlos/",
+      "title": "Filtros industriales para agua: cómo elegirlos",
+      "date": "2026-08-21",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/filtros-industriales-para-agua-como-elegirlos/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2226,
+      "old_url": "https://hidrotecnos.com/uncategorized/por-que-el-agua-sabe-mal/",
+      "old_path": "/uncategorized/por-que-el-agua-sabe-mal/",
+      "title": "Por qué el agua sabe mal y cómo solucionarlo",
+      "date": "2026-08-23",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/por-que-el-agua-sabe-mal/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2228,
+      "old_url": "https://hidrotecnos.com/uncategorized/razones-eliminar-botellones-corporativos/",
+      "old_path": "/uncategorized/razones-eliminar-botellones-corporativos/",
+      "title": "7 razones para eliminar botellones corporativos",
+      "date": "2026-08-25",
+      "group": "servicio",
+      "new_path": "/servicio/razones-eliminar-botellones-corporativos/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2230,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-elegir-bebederos-comerciales-fiables/",
+      "old_path": "/uncategorized/como-elegir-bebederos-comerciales-fiables/",
+      "title": "Cómo elegir bebederos comerciales fiables",
+      "date": "2026-08-27",
+      "group": "equipos",
+      "new_path": "/equipos/como-elegir-bebederos-comerciales-fiables/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2232,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-purificada-calidad-cada-dia/",
+      "old_path": "/uncategorized/agua-purificada-calidad-cada-dia/",
+      "title": "Agua purificada: calidad que se nota cada día",
+      "date": "2026-08-29",
+      "group": "calidad",
+      "new_path": "/calidad/agua-purificada-calidad-cada-dia/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2234,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-reducir-botellones-en-oficina/",
+      "old_path": "/uncategorized/como-reducir-botellones-en-oficina/",
+      "title": "Cómo reducir botellones en la oficina",
+      "date": "2026-08-31",
+      "group": "servicio",
+      "new_path": "/servicio/como-reducir-botellones-en-oficina/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2236,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-mantenimiento-fuentes-de-agua/",
+      "old_path": "/uncategorized/guia-mantenimiento-fuentes-de-agua/",
+      "title": "Guía de mantenimiento de fuentes de agua",
+      "date": "2026-09-02",
+      "group": "servicio",
+      "new_path": "/servicio/guia-mantenimiento-fuentes-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2238,
+      "old_url": "https://hidrotecnos.com/uncategorized/purificador-para-casa-con-ninos/",
+      "old_path": "/uncategorized/purificador-para-casa-con-ninos/",
+      "title": "Cómo elegir un purificador para casa con niños",
+      "date": "2026-09-04",
+      "group": "soluciones",
+      "new_path": "/soluciones/purificador-para-casa-con-ninos/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2240,
+      "old_url": "https://hidrotecnos.com/uncategorized/caso-planta-con-agua-filtrada/",
+      "old_path": "/uncategorized/caso-planta-con-agua-filtrada/",
+      "title": "Caso: planta con agua filtrada y operación segura",
+      "date": "2026-09-06",
+      "group": "casos",
+      "new_path": "/casos/caso-planta-con-agua-filtrada/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2242,
+      "old_url": "https://hidrotecnos.com/uncategorized/hidratacion-empresarial-panama-oeste/",
+      "old_path": "/uncategorized/hidratacion-empresarial-panama-oeste/",
+      "title": "Hidratación empresarial en Panamá Oeste fiable",
+      "date": "2026-09-08",
+      "group": "cobertura",
+      "new_path": "/cobertura/hidratacion-empresarial-panama-oeste/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2244,
+      "old_url": "https://hidrotecnos.com/uncategorized/resenas-llenadores-automaticos/",
+      "old_path": "/uncategorized/resenas-llenadores-automaticos/",
+      "title": "Reseñas de llenadores automáticos fiables",
+      "date": "2026-09-10",
+      "group": "equipos",
+      "new_path": "/equipos/resenas-llenadores-automaticos/",
+      "decision": "migrar + fusionar (destino colisiona con resenas-llenadores-automaticos-2)"
+    },
+    {
+      "id": 2245,
+      "old_url": "https://hidrotecnos.com/uncategorized/resenas-llenadores-automaticos-2/",
+      "old_path": "/uncategorized/resenas-llenadores-automaticos-2/",
+      "title": "Reseñas de llenadores automáticos fiables",
+      "date": "2026-09-10",
+      "group": "equipos",
+      "new_path": "/equipos/resenas-llenadores-automaticos/",
+      "decision": "migrar + fusionar (destino colisiona con resenas-llenadores-automaticos)"
+    },
+    {
+      "id": 2248,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-calcular-consumo-agua-oficina/",
+      "old_path": "/uncategorized/como-calcular-consumo-agua-oficina/",
+      "title": "Cómo calcular el consumo de agua en oficina",
+      "date": "2026-09-12",
+      "group": "soluciones",
+      "new_path": "/soluciones/como-calcular-consumo-agua-oficina/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2250,
+      "old_url": "https://hidrotecnos.com/uncategorized/alquiler-versus-compra-de-purificadores/",
+      "old_path": "/uncategorized/alquiler-versus-compra-de-purificadores/",
+      "title": "Alquiler versus compra de purificadores ¿qué conviene?",
+      "date": "2026-09-14",
+      "group": "planes",
+      "new_path": "/planes/alquiler-versus-compra-de-purificadores/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2252,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-filtracion-industrial-agua-segura/",
+      "old_path": "/uncategorized/guia-filtracion-industrial-agua-segura/",
+      "title": "Guía de filtración industrial para agua segura",
+      "date": "2026-09-16",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/guia-filtracion-industrial-agua-segura/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2254,
+      "old_url": "https://hidrotecnos.com/uncategorized/cambiar-filtro-fuente-agua/",
+      "old_path": "/uncategorized/cambiar-filtro-fuente-agua/",
+      "title": "Cómo cambiar filtro fuente de agua correctamente",
+      "date": "2026-09-18",
+      "group": "servicio",
+      "new_path": "/servicio/cambiar-filtro-fuente-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2256,
+      "old_url": "https://hidrotecnos.com/uncategorized/agua-filtrada-versus-agua-embotellada/",
+      "old_path": "/uncategorized/agua-filtrada-versus-agua-embotellada/",
+      "title": "Agua filtrada versus agua embotellada ¿cuál conviene?",
+      "date": "2026-09-20",
+      "group": "recursos",
+      "new_path": "/recursos/agua-filtrada-versus-agua-embotellada/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2258,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-programar-mantenimiento-de-fuentes-de-agua/",
+      "old_path": "/uncategorized/como-programar-mantenimiento-de-fuentes-de-agua/",
+      "title": "Cómo programar mantenimiento de fuentes de agua",
+      "date": "2026-09-22",
+      "group": "servicio",
+      "new_path": "/servicio/como-programar-mantenimiento-de-fuentes-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2260,
+      "old_url": "https://hidrotecnos.com/uncategorized/certificaciones-de-purificadores-de-agua/",
+      "old_path": "/uncategorized/certificaciones-de-purificadores-de-agua/",
+      "title": "Certificaciones de purificadores de agua fiables",
+      "date": "2026-09-24",
+      "group": "calidad",
+      "new_path": "/calidad/certificaciones-de-purificadores-de-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2262,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-presupuesto-purificadores-agua/",
+      "old_path": "/uncategorized/guia-presupuesto-purificadores-agua/",
+      "title": "Guía para presupuesto de purificadores de agua",
+      "date": "2026-09-26",
+      "group": "planes",
+      "new_path": "/planes/guia-presupuesto-purificadores-agua/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2264,
+      "old_url": "https://hidrotecnos.com/uncategorized/que-elimina-un-filtro-ultrafiltrante/",
+      "old_path": "/uncategorized/que-elimina-un-filtro-ultrafiltrante/",
+      "title": "Qué elimina un filtro ultrafiltrante de agua",
+      "date": "2026-09-28",
+      "group": "tecnologia",
+      "new_path": "/tecnologia/que-elimina-un-filtro-ultrafiltrante/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2266,
+      "old_url": "https://hidrotecnos.com/uncategorized/mejores-opciones-agua-residencial/",
+      "old_path": "/uncategorized/mejores-opciones-agua-residencial/",
+      "title": "Mejores opciones de agua residencial para tu hogar",
+      "date": "2026-09-30",
+      "group": "equipos",
+      "new_path": "/equipos/mejores-opciones-agua-residencial/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2268,
+      "old_url": "https://hidrotecnos.com/uncategorized/planes-flexibles-purificacion-empresarial/",
+      "old_path": "/uncategorized/planes-flexibles-purificacion-empresarial/",
+      "title": "Planes flexibles de purificación empresarial",
+      "date": "2026-10-02",
+      "group": "planes",
+      "new_path": "/planes/planes-flexibles-purificacion-empresarial/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2270,
+      "old_url": "https://hidrotecnos.com/uncategorized/reparacion-fuentes-murales/",
+      "old_path": "/uncategorized/reparacion-fuentes-murales/",
+      "title": "Reparación de fuentes murales: cuándo actuar",
+      "date": "2026-10-04",
+      "group": "servicio",
+      "new_path": "/servicio/reparacion-fuentes-murales/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2272,
+      "old_url": "https://hidrotecnos.com/uncategorized/guia-para-agua-purificada-escolar/",
+      "old_path": "/uncategorized/guia-para-agua-purificada-escolar/",
+      "title": "Guía para agua purificada escolar segura",
+      "date": "2026-10-06",
+      "group": "soluciones",
+      "new_path": "/soluciones/guia-para-agua-purificada-escolar/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2274,
+      "old_url": "https://hidrotecnos.com/uncategorized/evaluacion-filtros-bacterianos/",
+      "old_path": "/uncategorized/evaluacion-filtros-bacterianos/",
+      "title": "Evaluación de filtros bacterianos para agua segura",
+      "date": "2026-10-08",
+      "group": "calidad",
+      "new_path": "/calidad/evaluacion-filtros-bacterianos/",
+      "decision": "migrar"
+    },
+    {
+      "id": 2276,
+      "old_url": "https://hidrotecnos.com/uncategorized/como-detectar-fugas-en-dispensadores/",
+      "old_path": "/uncategorized/como-detectar-fugas-en-dispensadores/",
+      "title": "Cómo detectar fugas en dispensadores sin parar el servicio",
+      "date": "2026-10-10",
+      "group": "servicio",
+      "new_path": "/servicio/como-detectar-fugas-en-dispensadores/",
+      "decision": "migrar"
+    }
+  ],
+  "pages": [
+    {
+      "id": 1284,
+      "old_url": "https://hidrotecnos.com/respuesta/",
+      "old_path": "/respuesta/",
+      "title": "respuesta",
+      "new_path": "/gracias/",
+      "note": "Confirmacion de formulario"
+    },
+    {
+      "id": 856,
+      "old_url": "https://hidrotecnos.com/hogar/",
+      "old_path": "/hogar/",
+      "title": "Hogar",
+      "new_path": "/soluciones/hogar/",
+      "note": "Soluciones > Hogar"
+    },
+    {
+      "id": 849,
+      "old_url": "https://hidrotecnos.com/",
+      "old_path": "/",
+      "title": "Home",
+      "new_path": "/",
+      "note": "Inicio"
+    },
+    {
+      "id": 701,
+      "old_url": "https://hidrotecnos.com/contacto/",
+      "old_path": "/contacto/",
+      "title": "Contacto",
+      "new_path": "/hidrotecnos/contacto/",
+      "note": "Contacto"
+    },
+    {
+      "id": 685,
+      "old_url": "https://hidrotecnos.com/sobre-hidrotecnos/",
+      "old_path": "/sobre-hidrotecnos/",
+      "title": "Sobre Hidrotecnos",
+      "new_path": "/hidrotecnos/",
+      "note": "Institucional"
+    },
+    {
+      "id": 662,
+      "old_url": "https://hidrotecnos.com/fuentes-de-agua/",
+      "old_path": "/fuentes-de-agua/",
+      "title": "Fuentes de agua",
+      "new_path": "/equipos/fuentes-touchless/",
+      "note": "Equipos > Fuentes Touchless"
+    },
+    {
+      "id": 598,
+      "old_url": "https://hidrotecnos.com/oficina/",
+      "old_path": "/oficina/",
+      "title": "Oficina",
+      "new_path": "/soluciones/oficina/",
+      "note": "Soluciones > Oficina"
+    }
+  ]
+}

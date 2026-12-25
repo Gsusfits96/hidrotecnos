@@ -1,0 +1,1036 @@
+{
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/7902acc6-e025-470b-8f62-0b03089305a0.jpeg": {
+    "path": "/images/7902acc6-e025-470b-8f62-0b03089305a0.webp",
+    "width": 1024,
+    "height": 474,
+    "bytes": 17792,
+    "original_bytes": 41002,
+    "usada_en": [
+      "cuerpo:fuentes-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/Hidrotecnos-logo-blue.svg": {
+    "path": "/images/Hidrotecnos-logo-blue.svg",
+    "width": null,
+    "height": null,
+    "bytes": 6713,
+    "original_bytes": 6713,
+    "usada_en": [
+      "marca",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina",
+      "portada:post"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/Hidrotecnos-logo-white.svg": {
+    "path": "/images/Hidrotecnos-logo-white.svg",
+    "width": null,
+    "height": null,
+    "bytes": 6678,
+    "original_bytes": 6678,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:fuentes-de-agua",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "marca",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/asesor-nuevo-1-1.png": {
+    "path": "/images/asesor-nuevo-1-1.webp",
+    "width": 850,
+    "height": 896,
+    "bytes": 48854,
+    "original_bytes": 171382,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/asesor-nuevo-2-1-1.png": {
+    "path": "/images/asesor-nuevo-2-1-1.webp",
+    "width": 850,
+    "height": 896,
+    "bytes": 49688,
+    "original_bytes": 476209,
+    "usada_en": [
+      "cuerpo:hogar",
+      "portada:hogar",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/cropped-favicon-180x180.png": {
+    "path": "/images/cropped-favicon-180x180.webp",
+    "width": 180,
+    "height": 180,
+    "bytes": 1764,
+    "original_bytes": 1040,
+    "usada_en": [
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina",
+      "portada:post"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/cropped-favicon-192x192.png": {
+    "path": "/images/cropped-favicon-192x192.webp",
+    "width": 192,
+    "height": 192,
+    "bytes": 2044,
+    "original_bytes": 1182,
+    "usada_en": [
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina",
+      "portada:post"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/cropped-favicon-32x32.png": {
+    "path": "/images/cropped-favicon-32x32.webp",
+    "width": 32,
+    "height": 32,
+    "bytes": 446,
+    "original_bytes": 335,
+    "usada_en": [
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina",
+      "portada:post"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/fuentes-fonto-grande-1.png": {
+    "path": "/images/fuentes-fonto-grande-1.webp",
+    "width": 411,
+    "height": 546,
+    "bytes": 16424,
+    "original_bytes": 65270,
+    "usada_en": [
+      "cuerpo:fuentes-de-agua",
+      "destacada:fuente-de-agua-touchless-cuando-compensa",
+      "destacada:hidratacion-para-plantas-industriales"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/gota.png": {
+    "path": "/images/gota.webp",
+    "width": 198,
+    "height": 458,
+    "bytes": 12904,
+    "original_bytes": 14932,
+    "usada_en": [
+      "cuerpo:fuentes-de-agua",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/lateral3.jpg": {
+    "path": "/images/lateral3.webp",
+    "width": 741,
+    "height": 549,
+    "bytes": 37028,
+    "original_bytes": 55938,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/logo-01.png": {
+    "path": "/images/logo-01.webp",
+    "width": 121,
+    "height": 123,
+    "bytes": 2798,
+    "original_bytes": 1958,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/logo-02.png": {
+    "path": "/images/logo-02.webp",
+    "width": 121,
+    "height": 123,
+    "bytes": 3860,
+    "original_bytes": 1845,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:fuentes-de-agua",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/logo-03.png": {
+    "path": "/images/logo-03.webp",
+    "width": 206,
+    "height": 76,
+    "bytes": 5354,
+    "original_bytes": 2432,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/logo-04.png": {
+    "path": "/images/logo-04.webp",
+    "width": 121,
+    "height": 123,
+    "bytes": 2774,
+    "original_bytes": 1341,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:fuentes-de-agua",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/logo-05.png": {
+    "path": "/images/logo-05.webp",
+    "width": 121,
+    "height": 123,
+    "bytes": 7582,
+    "original_bytes": 5273,
+    "usada_en": [
+      "cuerpo:contacto",
+      "cuerpo:hogar",
+      "cuerpo:sobre-hidrotecnos",
+      "portada:contacto",
+      "portada:hogar",
+      "portada:home",
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/03/pestana01.jpg": {
+    "path": "/images/pestana01.webp",
+    "width": 741,
+    "height": 549,
+    "bytes": 43522,
+    "original_bytes": 66944,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/11.jpg": {
+    "path": "/images/11.webp",
+    "width": 469,
+    "height": 684,
+    "bytes": 25302,
+    "original_bytes": 151590,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/22.jpg": {
+    "path": "/images/22.webp",
+    "width": 453,
+    "height": 684,
+    "bytes": 27338,
+    "original_bytes": 146330,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/33.jpg": {
+    "path": "/images/33.webp",
+    "width": 435,
+    "height": 684,
+    "bytes": 15170,
+    "original_bytes": 122067,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/44.jpg": {
+    "path": "/images/44.webp",
+    "width": 463,
+    "height": 684,
+    "bytes": 22462,
+    "original_bytes": 132215,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/abajo-1.png": {
+    "path": "/images/abajo-1.webp",
+    "width": 460,
+    "height": 247,
+    "bytes": 10194,
+    "original_bytes": 122613,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/fondo-2-1.jpg": {
+    "path": "/images/fondo-2-1.webp",
+    "width": 928,
+    "height": 1152,
+    "bytes": 53160,
+    "original_bytes": 90229,
+    "usada_en": [
+      "destacada:como-reemplazar-botellones-de-agua",
+      "destacada:instalacion-de-dispensador-de-agua-sin-errores"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/fondo-oficina-1.jpg": {
+    "path": "/images/fondo-oficina-1.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 69636,
+    "original_bytes": 165964,
+    "usada_en": [
+      "destacada:suscripcion-dispensador-de-agua-que-conviene"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/imagen-bebe-2-1.jpg": {
+    "path": "/images/imagen-bebe-2-1.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 41816,
+    "original_bytes": 63425,
+    "usada_en": [
+      "portada:home"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/imagen-bebe-2.jpg": {
+    "path": "/images/imagen-bebe-2.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 39196,
+    "original_bytes": 113936,
+    "usada_en": [
+      "destacada:dispensador-purificador-para-hogar-como-elegir"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/imagen-mama-hija-2.jpg": {
+    "path": "/images/imagen-mama-hija-2.webp",
+    "width": 947,
+    "height": 630,
+    "bytes": 46978,
+    "original_bytes": 80927,
+    "usada_en": [
+      "destacada:alquiler-con-opcion-a-compra-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/nuevo.jpg": {
+    "path": "/images/nuevo.webp",
+    "width": 1345,
+    "height": 269,
+    "bytes": 6262,
+    "original_bytes": 23421,
+    "usada_en": [
+      "cuerpo:contacto",
+      "portada:contacto"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/ofi-rotacion-1.gif": {
+    "path": "/images/ofi-rotacion-1.webp",
+    "width": 420,
+    "height": 420,
+    "bytes": 17976,
+    "original_bytes": 375692,
+    "usada_en": [
+      "portada:oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/repartidores.jpg": {
+    "path": "/images/repartidores.webp",
+    "width": 706,
+    "height": 426,
+    "bytes": 29062,
+    "original_bytes": 67291,
+    "usada_en": [
+      "destacada:agua-purificada-para-oficinas-que-conviene",
+      "destacada:alquiler-de-dispensador-de-agua-que-conviene",
+      "destacada:dispensador-purificador-para-oficina",
+      "destacada:fuente-de-agua-cual-elegir-y-por-que"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/04/rotacion-1-3.gif": {
+    "path": "/images/rotacion-1-3.webp",
+    "width": 420,
+    "height": 420,
+    "bytes": 42372,
+    "original_bytes": 663721,
+    "usada_en": [
+      "cuerpo:hogar",
+      "destacada:que-es-ultrafiltracion-de-agua",
+      "portada:hogar"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/05/Captura-de-pantalla-2026-06-03-032856.png": {
+    "path": "/images/Captura-de-pantalla-2026-06-03-032856.webp",
+    "width": 1615,
+    "height": 515,
+    "bytes": 53364,
+    "original_bytes": 158598,
+    "usada_en": [
+      "destacada:sistema-de-purificacion-4-etapas-conviene"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/agua-fria-purificada-sin-botellon-vale-la-pena-featured.webp": {
+    "path": "/images/agua-fria-purificada-sin-botellon-vale-la-pena-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 51026,
+    "original_bytes": 51026,
+    "usada_en": [
+      "destacada:agua-fria-purificada-sin-botellon"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/agua-purificada-para-escuelas-que-evaluar-featured.webp": {
+    "path": "/images/agua-purificada-para-escuelas-que-evaluar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 58410,
+    "original_bytes": 58410,
+    "usada_en": [
+      "destacada:agua-purificada-para-escuelas"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/cada-cuanto-cambiar-filtros-de-agua-featured.webp": {
+    "path": "/images/cada-cuanto-cambiar-filtros-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 63302,
+    "original_bytes": 63302,
+    "usada_en": [
+      "destacada:cada-cuanto-cambiar-filtros-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/como-elegir-purificador-para-casa-sin-fallar-featured.webp": {
+    "path": "/images/como-elegir-purificador-para-casa-sin-fallar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 76186,
+    "original_bytes": 76186,
+    "usada_en": [
+      "destacada:como-elegir-purificador-para-casa"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/dispensador-para-oficina-panama-que-elegir-featured.webp": {
+    "path": "/images/dispensador-para-oficina-panama-que-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 41306,
+    "original_bytes": 41306,
+    "usada_en": [
+      "destacada:dispensador-para-oficina-panama-que-elegir"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/guia-de-hidratacion-para-oficinas-eficaz-featured.webp": {
+    "path": "/images/guia-de-hidratacion-para-oficinas-eficaz-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 39684,
+    "original_bytes": 39684,
+    "usada_en": [
+      "destacada:guia-de-hidratacion-para-oficinas-eficaz"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/mantenimiento-de-dispensadores-de-agua-featured.webp": {
+    "path": "/images/mantenimiento-de-dispensadores-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 46610,
+    "original_bytes": 46610,
+    "usada_en": [
+      "destacada:mantenimiento-de-dispensadores-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/osmosis-o-ultrafiltracion-domestica-que-elegir-featured.webp": {
+    "path": "/images/osmosis-o-ultrafiltracion-domestica-que-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 46974,
+    "original_bytes": 46974,
+    "usada_en": [
+      "destacada:osmosis-o-ultrafiltracion-domestica"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/prueba-gratis-de-dispensador-de-agua-featured.webp": {
+    "path": "/images/prueba-gratis-de-dispensador-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 38846,
+    "original_bytes": 38846,
+    "usada_en": [
+      "destacada:prueba-gratis-dispensador-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/purificador-de-agua-panama-que-elegir-featured.webp": {
+    "path": "/images/purificador-de-agua-panama-que-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 56784,
+    "original_bytes": 56784,
+    "usada_en": [
+      "destacada:purificador-de-agua-panama-que-elegir"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/purificador-vs-botellones-de-agua-que-conviene-featured.webp": {
+    "path": "/images/purificador-vs-botellones-de-agua-que-conviene-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 51396,
+    "original_bytes": 51396,
+    "usada_en": [
+      "destacada:purificador-vs-botellones-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/06/servicio-tecnico-para-purificadores-comerciales-featured.webp": {
+    "path": "/images/servicio-tecnico-para-purificadores-comerciales-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 42804,
+    "original_bytes": 42804,
+    "usada_en": [
+      "destacada:servicio-tecnico-purificadores-comerciales"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/agua-purificada-panama-oeste-sin-complicaciones-featured.webp": {
+    "path": "/images/agua-purificada-panama-oeste-sin-complicaciones-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 103646,
+    "original_bytes": 103646,
+    "usada_en": [
+      "destacada:agua-purificada-panama-oeste"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/botellones-o-dispensador-purificador-que-conviene-featured.webp": {
+    "path": "/images/botellones-o-dispensador-purificador-que-conviene-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 49426,
+    "original_bytes": 49426,
+    "usada_en": [
+      "destacada:botellones-o-dispensador-purificador"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/como-elegir-una-fuente-touchless-escolar-featured.webp": {
+    "path": "/images/como-elegir-una-fuente-touchless-escolar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 54246,
+    "original_bytes": 54246,
+    "usada_en": [
+      "destacada:como-elegir-fuente-touchless-escolar"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/como-funciona-un-dispensador-sin-botellon-featured.webp": {
+    "path": "/images/como-funciona-un-dispensador-sin-botellon-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 45260,
+    "original_bytes": 45260,
+    "usada_en": [
+      "destacada:como-funciona-dispensador-sin-botellon"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/compra-o-renta-purificador-elige-bien-featured.webp": {
+    "path": "/images/compra-o-renta-purificador-elige-bien-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 53886,
+    "original_bytes": 53886,
+    "usada_en": [
+      "destacada:compra-o-renta-purificador"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/cuanto-dura-un-filtro-purificador-de-agua-featured.webp": {
+    "path": "/images/cuanto-dura-un-filtro-purificador-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 50858,
+    "original_bytes": 50858,
+    "usada_en": [
+      "destacada:cuanto-dura-un-filtro-purificador"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/dispensadores-purificadores-para-empresas-featured.webp": {
+    "path": "/images/dispensadores-purificadores-para-empresas-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 42512,
+    "original_bytes": 42512,
+    "usada_en": [
+      "destacada:dispensadores-purificadores-para-empresas"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/guia-de-suscripcion-de-agua-purificada-en-oficina-featured.webp": {
+    "path": "/images/guia-de-suscripcion-de-agua-purificada-en-oficina-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 38354,
+    "original_bytes": 38354,
+    "usada_en": [
+      "destacada:guia-suscripcion-agua-purificada-oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/guia-para-elegir-fuente-corporativa-7-claves-featured.webp": {
+    "path": "/images/guia-para-elegir-fuente-corporativa-7-claves-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 65266,
+    "original_bytes": 65266,
+    "usada_en": [
+      "destacada:guia-para-elegir-fuente-corporativa"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/mejores-dispensadores-sin-botellon-para-hogar-featured.webp": {
+    "path": "/images/mejores-dispensadores-sin-botellon-para-hogar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 45244,
+    "original_bytes": 45244,
+    "usada_en": [
+      "destacada:mejores-dispensadores-sin-botellon-hogar"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/mejores-fuentes-touchless-comerciales-en-panama-featured.webp": {
+    "path": "/images/mejores-fuentes-touchless-comerciales-en-panama-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 60024,
+    "original_bytes": 60024,
+    "usada_en": [
+      "destacada:mejores-fuentes-touchless-comerciales-panama"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/purificadores-de-agua-para-hogares-cual-elegir-featured.webp": {
+    "path": "/images/purificadores-de-agua-para-hogares-cual-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 52522,
+    "original_bytes": 52522,
+    "usada_en": [
+      "destacada:purificadores-de-agua-para-hogares-cual-elegir"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/reparacion-fuente-agua-panama-que-revisar-featured.webp": {
+    "path": "/images/reparacion-fuente-agua-panama-que-revisar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 73676,
+    "original_bytes": 73676,
+    "usada_en": [
+      "destacada:reparacion-fuente-agua-panama"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/tipos-de-purificadores-sin-botellon-para-elegir-featured.webp": {
+    "path": "/images/tipos-de-purificadores-sin-botellon-para-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 39626,
+    "original_bytes": 39626,
+    "usada_en": [
+      "destacada:tipos-de-purificadores-sin-botellon"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/ultrafiltracion-vs-osmosis-inversa-featured-1080x675.webp": {
+    "path": "/images/ultrafiltracion-vs-osmosis-inversa-featured-1080x675.webp",
+    "width": 1080,
+    "height": 675,
+    "bytes": 61086,
+    "original_bytes": 61086,
+    "usada_en": [
+      "portada:post"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/07/ultrafiltracion-vs-osmosis-inversa-featured.webp": {
+    "path": "/images/ultrafiltracion-vs-osmosis-inversa-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 72516,
+    "original_bytes": 72516,
+    "usada_en": [
+      "destacada:ultrafiltracion-vs-osmosis-inversa"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/7-razones-para-eliminar-botellones-corporativos-featured.webp": {
+    "path": "/images/7-razones-para-eliminar-botellones-corporativos-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 85796,
+    "original_bytes": 85796,
+    "usada_en": [
+      "destacada:razones-eliminar-botellones-corporativos"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/agua-purificada-calidad-que-se-nota-cada-dia-featured.webp": {
+    "path": "/images/agua-purificada-calidad-que-se-nota-cada-dia-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 72080,
+    "original_bytes": 72080,
+    "usada_en": [
+      "destacada:agua-purificada-calidad-cada-dia"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/ahorro-mensual-sin-botellones-empresariales-featured.webp": {
+    "path": "/images/ahorro-mensual-sin-botellones-empresariales-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 43764,
+    "original_bytes": 43764,
+    "usada_en": [
+      "destacada:ahorro-mensual-sin-botellones-empresariales"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/beneficios-del-agua-filtrada-en-la-oficina-featured.webp": {
+    "path": "/images/beneficios-del-agua-filtrada-en-la-oficina-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 63330,
+    "original_bytes": 63330,
+    "usada_en": [
+      "destacada:beneficios-agua-filtrada-oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/como-elegir-bebederos-comerciales-fiables-featured.webp": {
+    "path": "/images/como-elegir-bebederos-comerciales-fiables-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 51204,
+    "original_bytes": 51204,
+    "usada_en": [
+      "destacada:como-elegir-bebederos-comerciales-fiables"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/como-elegir-una-fuente-de-agua-para-alto-trafico-featured.webp": {
+    "path": "/images/como-elegir-una-fuente-de-agua-para-alto-trafico-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 33078,
+    "original_bytes": 33078,
+    "usada_en": [
+      "destacada:fuente-de-agua-para-alto-trafico"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/como-funciona-el-agua-purificada-empresarial-featured.webp": {
+    "path": "/images/como-funciona-el-agua-purificada-empresarial-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 41722,
+    "original_bytes": 41722,
+    "usada_en": [
+      "destacada:como-funciona-agua-purificada-empresarial"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/como-reducir-botellones-en-la-oficina-featured.webp": {
+    "path": "/images/como-reducir-botellones-en-la-oficina-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 62700,
+    "original_bytes": 62700,
+    "usada_en": [
+      "destacada:como-reducir-botellones-en-oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/filtros-industriales-para-agua-como-elegirlos-featured.webp": {
+    "path": "/images/filtros-industriales-para-agua-como-elegirlos-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 75344,
+    "original_bytes": 75344,
+    "usada_en": [
+      "destacada:filtros-industriales-para-agua-como-elegirlos"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/guia-para-bebederos-en-plantas-industriales-featured.webp": {
+    "path": "/images/guia-para-bebederos-en-plantas-industriales-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 47164,
+    "original_bytes": 47164,
+    "usada_en": [
+      "destacada:guia-bebederos-plantas-industriales"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/mejores-equipos-para-llenar-botellas-en-2026-featured.webp": {
+    "path": "/images/mejores-equipos-para-llenar-botellas-en-2026-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 92948,
+    "original_bytes": 92948,
+    "usada_en": [
+      "destacada:mejores-equipos-para-llenar-botellas"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/mejores-sistemas-de-hidratacion-empresarial-featured.webp": {
+    "path": "/images/mejores-sistemas-de-hidratacion-empresarial-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 58364,
+    "original_bytes": 58364,
+    "usada_en": [
+      "destacada:mejores-sistemas-hidratacion-empresarial"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/planes-mensuales-versus-compra-directa-cual-elegir-featured.webp": {
+    "path": "/images/planes-mensuales-versus-compra-directa-cual-elegir-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 49958,
+    "original_bytes": 49958,
+    "usada_en": [
+      "destacada:planes-mensuales-versus-compra-directa"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/por-que-el-agua-sabe-mal-y-como-solucionarlo-featured.webp": {
+    "path": "/images/por-que-el-agua-sabe-mal-y-como-solucionarlo-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 63838,
+    "original_bytes": 63838,
+    "usada_en": [
+      "destacada:por-que-el-agua-sabe-mal"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/que-mantenimiento-necesita-una-fuente-touchless-featured.webp": {
+    "path": "/images/que-mantenimiento-necesita-una-fuente-touchless-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 54004,
+    "original_bytes": 54004,
+    "usada_en": [
+      "destacada:que-mantenimiento-necesita-fuente-touchless"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/08/resena-de-dispensador-conectado-a-tuberia-featured.webp": {
+    "path": "/images/resena-de-dispensador-conectado-a-tuberia-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 37814,
+    "original_bytes": 37814,
+    "usada_en": [
+      "destacada:resena-dispensador-conectado-a-tuberia"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/agua-filtrada-versus-agua-embotellada-cual-convien-featured.webp": {
+    "path": "/images/agua-filtrada-versus-agua-embotellada-cual-convien-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 73036,
+    "original_bytes": 73036,
+    "usada_en": [
+      "destacada:agua-filtrada-versus-agua-embotellada"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/alquiler-versus-compra-de-purificadores-que-convie-featured.webp": {
+    "path": "/images/alquiler-versus-compra-de-purificadores-que-convie-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 55600,
+    "original_bytes": 55600,
+    "usada_en": [
+      "destacada:alquiler-versus-compra-de-purificadores"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/caso-planta-con-agua-filtrada-y-operacion-segura-featured.webp": {
+    "path": "/images/caso-planta-con-agua-filtrada-y-operacion-segura-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 83998,
+    "original_bytes": 83998,
+    "usada_en": [
+      "destacada:caso-planta-con-agua-filtrada"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/certificaciones-de-purificadores-de-agua-fiables-featured.webp": {
+    "path": "/images/certificaciones-de-purificadores-de-agua-fiables-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 62450,
+    "original_bytes": 62450,
+    "usada_en": [
+      "destacada:certificaciones-de-purificadores-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/como-calcular-el-consumo-de-agua-en-oficina-featured.webp": {
+    "path": "/images/como-calcular-el-consumo-de-agua-en-oficina-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 69162,
+    "original_bytes": 69162,
+    "usada_en": [
+      "destacada:como-calcular-consumo-agua-oficina"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/como-cambiar-filtro-fuente-de-agua-correctamente-featured.webp": {
+    "path": "/images/como-cambiar-filtro-fuente-de-agua-correctamente-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 55222,
+    "original_bytes": 55222,
+    "usada_en": [
+      "destacada:cambiar-filtro-fuente-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/como-elegir-un-purificador-para-casa-con-ninos-featured.webp": {
+    "path": "/images/como-elegir-un-purificador-para-casa-con-ninos-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 91488,
+    "original_bytes": 91488,
+    "usada_en": [
+      "destacada:purificador-para-casa-con-ninos"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/como-programar-mantenimiento-de-fuentes-de-agua-featured.webp": {
+    "path": "/images/como-programar-mantenimiento-de-fuentes-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 75670,
+    "original_bytes": 75670,
+    "usada_en": [
+      "destacada:como-programar-mantenimiento-de-fuentes-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/guia-de-filtracion-industrial-para-agua-segura-featured.webp": {
+    "path": "/images/guia-de-filtracion-industrial-para-agua-segura-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 81770,
+    "original_bytes": 81770,
+    "usada_en": [
+      "destacada:guia-filtracion-industrial-agua-segura"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/guia-de-mantenimiento-de-fuentes-de-agua-featured.webp": {
+    "path": "/images/guia-de-mantenimiento-de-fuentes-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 72282,
+    "original_bytes": 72282,
+    "usada_en": [
+      "destacada:guia-mantenimiento-fuentes-de-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/guia-para-presupuesto-de-purificadores-de-agua-featured.webp": {
+    "path": "/images/guia-para-presupuesto-de-purificadores-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 77108,
+    "original_bytes": 77108,
+    "usada_en": [
+      "destacada:guia-presupuesto-purificadores-agua"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/hidratacion-empresarial-en-panama-oeste-fiable-featured.webp": {
+    "path": "/images/hidratacion-empresarial-en-panama-oeste-fiable-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 58618,
+    "original_bytes": 58618,
+    "usada_en": [
+      "destacada:hidratacion-empresarial-panama-oeste"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/mejores-opciones-de-agua-residencial-para-tu-hogar-featured.webp": {
+    "path": "/images/mejores-opciones-de-agua-residencial-para-tu-hogar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 62532,
+    "original_bytes": 62532,
+    "usada_en": [
+      "destacada:mejores-opciones-agua-residencial"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/que-elimina-un-filtro-ultrafiltrante-de-agua-featured.webp": {
+    "path": "/images/que-elimina-un-filtro-ultrafiltrante-de-agua-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 85958,
+    "original_bytes": 85958,
+    "usada_en": [
+      "destacada:que-elimina-un-filtro-ultrafiltrante"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/09/resenas-de-llenadores-automaticos-fiables-featured.webp": {
+    "path": "/images/resenas-de-llenadores-automaticos-fiables-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 79398,
+    "original_bytes": 79398,
+    "usada_en": [
+      "destacada:resenas-llenadores-automaticos",
+      "destacada:resenas-llenadores-automaticos-2"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/10/como-detectar-fugas-en-dispensadores-sin-parar-el-featured.webp": {
+    "path": "/images/como-detectar-fugas-en-dispensadores-sin-parar-el-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 44768,
+    "original_bytes": 44768,
+    "usada_en": [
+      "destacada:como-detectar-fugas-en-dispensadores"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/10/evaluacion-de-filtros-bacterianos-para-agua-segura-featured.webp": {
+    "path": "/images/evaluacion-de-filtros-bacterianos-para-agua-segura-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 70672,
+    "original_bytes": 70672,
+    "usada_en": [
+      "destacada:evaluacion-filtros-bacterianos"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/10/guia-para-agua-purificada-escolar-segura-featured.webp": {
+    "path": "/images/guia-para-agua-purificada-escolar-segura-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 82384,
+    "original_bytes": 82384,
+    "usada_en": [
+      "destacada:guia-para-agua-purificada-escolar"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/10/planes-flexibles-de-purificacion-empresarial-featured.webp": {
+    "path": "/images/planes-flexibles-de-purificacion-empresarial-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 70018,
+    "original_bytes": 70018,
+    "usada_en": [
+      "destacada:planes-flexibles-purificacion-empresarial"
+    ]
+  },
+  "https://hidrotecnos.com/wp-content/uploads/2026/10/reparacion-de-fuentes-murales-cuando-actuar-featured.webp": {
+    "path": "/images/reparacion-de-fuentes-murales-cuando-actuar-featured.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 69980,
+    "original_bytes": 69980,
+    "usada_en": [
+      "destacada:reparacion-fuentes-murales"
+    ]
+  }
+}

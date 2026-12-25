@@ -1,0 +1,27 @@
+/* EQUIPO */
+
+    Desarrollado por:   Nexgenpixels
+                        https://nexgenpixels.com
+
+    Para el cliente:    Hidrosoluciones Tecnológicas, S.A.
+                        Hidrotecnos Panamá
+                        https://hidrotecnos.com
+                        +507 6948-4747
+
+/* SITIO */
+
+    Última actualización: 2026
+    Idioma:               Español (Panamá)
+    Estándares:           WCAG 2.2 nivel AA
+    Tecnología:           Next.js, React, TypeScript, Tailwind CSS
+    Tipografía:           Lato
+    Color de marca:       #007FA9
+
+/* NOTA */
+
+    Este archivo existe por convención de humans.txt: la información del equipo
+    que hay detrás de un sitio, legible por personas, en un archivo que las
+    máquinas no interpretan como contenido.
+
+    El contenido editorial, las certificaciones y los datos técnicos son
+    propiedad de Hidrotecnos. El diseño y el desarrollo son de Nexgenpixels.

@@ -1,0 +1,71 @@
+{
+  "name": "hidrotecnos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sitio web de Hidrotecnos (Hidrosoluciones Tecnológicas, S.A.) — reconstrucción integral sobre Next.js",
+  "author": "Nexgenpixels (https://nexgenpixels.com)",
+  "contributors": [
+    "Nexgenpixels <https://nexgenpixels.com>"
+  ],
+  "homepage": "https://nexgenpixels.com",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "ci": "npm run typecheck && npm run test:calculators && npm run test:leads && npm run test:consent && npm run build",
+    "verify": "npm run ci && python3 audit/verifica_secretos.py && python3 audit/verifica_fichas.py && python3 audit/verifica_precios.py && python3 audit/audita_metadata.py && python3 audit/verifica_build.py && python3 audit/verifica_notas_internas.py && python3 audit/verifica_guiones.py && python3 audit/verifica_firma.py && python3 audit/verifica_cabecera.py && python3 audit/verifica_consola_navegador.py && python3 audit/verifica_consentimiento.py && python3 audit/verifica_e2e.py && python3 audit/audita_movil.py && python3 audit/verifica_recorrido.py",
+    "test:calculators": "node scripts/test-calculators.mjs",
+    "test:leads": "node scripts/test-leads.mjs",
+    "test:consent": "node scripts/test-consent.mjs",
+    "sync:content": "node scripts/sync-content.mjs",
+    "audit:migracion": "python3 audit/mapa_migracion.py && python3 audit/informe_migracion.py",
+    "audit:calidad": "python3 audit/informe_calidad.py",
+    "audit:seo": "python3 audit/audita_seo.py",
+    "audit:metadata": "python3 audit/audita_metadata.py",
+    "audit:presupuesto": "python3 audit/presupuesto_marcado.py",
+    "og:generar": "node scripts/genera-og.mjs",
+    "audit:velocidad": "python3 audit/audita_velocidad.py",
+    "verify:build": "python3 audit/verifica_build.py",
+    "verify:precios": "python3 audit/verifica_precios.py",
+    "verify:fichas": "python3 audit/verifica_fichas.py",
+    "verify:secretos": "python3 audit/verifica_secretos.py",
+    "verify:firma": "python3 audit/verifica_firma.py",
+    "verify:consola": "python3 audit/verifica_consola_navegador.py",
+    "verify:cabecera": "python3 audit/verifica_cabecera.py",
+    "verify:movil": "python3 audit/audita_movil.py",
+    "verify:notas": "python3 audit/verifica_notas_internas.py",
+    "verify:guiones": "python3 audit/verifica_guiones.py",
+    "verify:recorrido": "python3 audit/verifica_recorrido.py",
+    "verify:diseno": "python3 audit/verifica_diseno_uniforme.py",
+    "verify:consentimiento": "python3 audit/verifica_consentimiento.py",
+    "verify:rastreo": "python3 audit/verifica_rastreo_navegador.py",
+    "verify:e2e": "python3 audit/verifica_e2e.py"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "browserslist": [
+    "chrome >= 111",
+    "edge >= 111",
+    "firefox >= 111",
+    "safari >= 16.4",
+    "not dead"
+  ],
+  "dependencies": {
+    "next": "15.5.27",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0"
+  }
+}
